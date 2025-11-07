@@ -1,0 +1,6489 @@
+nohup: no se tendrá en cuenta la entrada
+Size 1000 ; Density 0.1 ; Iteration 1 :
+Creating initial poblation: 
+5, 53
+Starting with Evolutive Algorithm: 
+1231, 54
+2780, 55
+6145, 56
+56,6145
+
+Size 1000 ; Density 0.1 ; Iteration 2 :
+Creating initial poblation: 
+4, 47
+8, 49
+13, 50
+25, 51
+Starting with Evolutive Algorithm: 
+373, 52
+799, 53
+2559, 54
+4338, 55
+4355, 56
+56,4355
+
+Size 1000 ; Density 0.1 ; Iteration 3 :
+Creating initial poblation: 
+4, 48
+8, 51
+17, 55
+Starting with Evolutive Algorithm: 
+2070, 56
+2478, 57
+4043, 58
+58,4043
+
+Size 1000 ; Density 0.1 ; Iteration 4 :
+Creating initial poblation: 
+5, 49
+10, 50
+20, 53
+Starting with Evolutive Algorithm: 
+120, 54
+4659, 56
+9241, 57
+57,9241
+
+Size 1000 ; Density 0.1 ; Iteration 5 :
+Creating initial poblation: 
+5, 51
+22, 52
+62, 53
+Starting with Evolutive Algorithm: 
+166, 54
+5217, 55
+55,5217
+
+Size 1000 ; Density 0.1 ; Iteration 6 :
+Creating initial poblation: 
+4, 50
+54, 52
+Starting with Evolutive Algorithm: 
+1396, 53
+4329, 54
+5775, 55
+6850, 58
+58,6850
+
+Size 1000 ; Density 0.1 ; Iteration 7 :
+Creating initial poblation: 
+4, 46
+8, 48
+16, 49
+29, 51
+Starting with Evolutive Algorithm: 
+154, 52
+285, 56
+56,285
+
+Size 1000 ; Density 0.1 ; Iteration 8 :
+Creating initial poblation: 
+4, 48
+9, 51
+47, 53
+67, 55
+Starting with Evolutive Algorithm: 
+8589, 56
+56,8589
+
+Size 1000 ; Density 0.1 ; Iteration 9 :
+Creating initial poblation: 
+5, 50
+27, 51
+55, 54
+Starting with Evolutive Algorithm: 
+7000, 55
+55,7000
+
+Size 1000 ; Density 0.1 ; Iteration 10 :
+Creating initial poblation: 
+5, 53
+36, 54
+49, 55
+Starting with Evolutive Algorithm: 
+224, 56
+6221, 58
+58,6221
+
+Size 1000 ; Density 0.1 ; Iteration 11 :
+Creating initial poblation: 
+4, 47
+8, 49
+16, 50
+Starting with Evolutive Algorithm: 
+475, 51
+769, 53
+9440, 55
+55,9440
+
+Size 1000 ; Density 0.1 ; Iteration 12 :
+Creating initial poblation: 
+5, 53
+30, 54
+Starting with Evolutive Algorithm: 
+2706, 55
+4146, 56
+56,4146
+
+Size 1000 ; Density 0.1 ; Iteration 13 :
+Creating initial poblation: 
+4, 45
+9, 52
+56, 56
+Starting with Evolutive Algorithm: 
+56,4
+
+Size 1000 ; Density 0.1 ; Iteration 14 :
+Creating initial poblation: 
+4, 48
+12, 51
+21, 52
+Starting with Evolutive Algorithm: 
+2596, 53
+6373, 54
+54,6373
+
+Size 1000 ; Density 0.1 ; Iteration 15 :
+Creating initial poblation: 
+5, 54
+Starting with Evolutive Algorithm: 
+1803, 55
+3663, 58
+58,3663
+
+Size 1000 ; Density 0.1 ; Iteration 16 :
+Creating initial poblation: 
+5, 52
+41, 53
+Starting with Evolutive Algorithm: 
+285, 55
+1623, 56
+8237, 57
+57,8237
+
+Size 1000 ; Density 0.1 ; Iteration 17 :
+Creating initial poblation: 
+4, 52
+16, 53
+37, 54
+Starting with Evolutive Algorithm: 
+489, 55
+1704, 56
+2961, 57
+8626, 58
+58,8626
+
+Size 1000 ; Density 0.1 ; Iteration 18 :
+Creating initial poblation: 
+4, 48
+13, 50
+30, 51
+Starting with Evolutive Algorithm: 
+375, 52
+497, 54
+6639, 56
+56,6639
+
+Size 1000 ; Density 0.1 ; Iteration 19 :
+Creating initial poblation: 
+4, 49
+8, 52
+24, 53
+73, 55
+Starting with Evolutive Algorithm: 
+2068, 56
+56,2068
+
+Size 1000 ; Density 0.1 ; Iteration 20 :
+Creating initial poblation: 
+4, 47
+8, 51
+25, 54
+Starting with Evolutive Algorithm: 
+234, 55
+1438, 56
+5259, 57
+57,5259
+
+Size 1000 ; Density 0.1 ; Iteration 21 :
+Creating initial poblation: 
+4, 46
+9, 51
+27, 52
+Starting with Evolutive Algorithm: 
+208, 54
+481, 55
+7200, 56
+56,7200
+
+Size 1000 ; Density 0.1 ; Iteration 22 :
+Creating initial poblation: 
+4, 50
+28, 51
+Starting with Evolutive Algorithm: 
+1041, 52
+1243, 53
+5195, 54
+6148, 55
+55,6148
+
+Size 1000 ; Density 0.1 ; Iteration 23 :
+Creating initial poblation: 
+4, 49
+33, 53
+Starting with Evolutive Algorithm: 
+1111, 54
+1977, 55
+9765, 56
+56,9765
+
+Size 1000 ; Density 0.1 ; Iteration 24 :
+Creating initial poblation: 
+4, 45
+8, 50
+20, 52
+Starting with Evolutive Algorithm: 
+1557, 54
+2851, 56
+6049, 57
+7083, 58
+58,7083
+
+Size 1000 ; Density 0.1 ; Iteration 25 :
+Creating initial poblation: 
+4, 48
+9, 51
+42, 53
+Starting with Evolutive Algorithm: 
+3561, 54
+54,3561
+
+Size 1000 ; Density 0.1 ; Iteration 26 :
+Creating initial poblation: 
+4, 51
+13, 52
+26, 54
+81, 56
+Starting with Evolutive Algorithm: 
+4456, 57
+57,4456
+
+Size 1000 ; Density 0.1 ; Iteration 27 :
+Creating initial poblation: 
+4, 49
+8, 50
+17, 51
+22, 54
+Starting with Evolutive Algorithm: 
+575, 56
+5391, 57
+57,5391
+
+Size 1000 ; Density 0.1 ; Iteration 28 :
+Creating initial poblation: 
+4, 50
+20, 52
+Starting with Evolutive Algorithm: 
+2848, 54
+4078, 55
+55,4078
+
+Size 1000 ; Density 0.1 ; Iteration 29 :
+Creating initial poblation: 
+4, 48
+8, 49
+16, 52
+83, 54
+Starting with Evolutive Algorithm: 
+1482, 55
+3464, 56
+56,3464
+
+Size 1000 ; Density 0.1 ; Iteration 30 :
+Creating initial poblation: 
+4, 50
+13, 52
+74, 54
+Starting with Evolutive Algorithm: 
+1373, 55
+5774, 57
+57,5774
+
+Size 1000 ; Density 0.2 ; Iteration 1 :
+Creating initial poblation: 
+2, 26
+8, 27
+12, 28
+30, 29
+Starting with Evolutive Algorithm: 
+286, 30
+2565, 31
+31,2565
+
+Size 1000 ; Density 0.2 ; Iteration 2 :
+Creating initial poblation: 
+2, 26
+4, 28
+38, 29
+Starting with Evolutive Algorithm: 
+822, 30
+1528, 31
+31,1528
+
+Size 1000 ; Density 0.2 ; Iteration 3 :
+Creating initial poblation: 
+2, 26
+6, 28
+Starting with Evolutive Algorithm: 
+187, 30
+1989, 31
+7094, 32
+32,7094
+
+Size 1000 ; Density 0.2 ; Iteration 4 :
+Creating initial poblation: 
+2, 29
+Starting with Evolutive Algorithm: 
+246, 31
+7246, 32
+32,7246
+
+Size 1000 ; Density 0.2 ; Iteration 5 :
+Creating initial poblation: 
+2, 25
+4, 27
+12, 31
+Starting with Evolutive Algorithm: 
+31,2
+
+Size 1000 ; Density 0.2 ; Iteration 6 :
+Creating initial poblation: 
+2, 26
+10, 27
+20, 28
+Starting with Evolutive Algorithm: 
+465, 29
+1898, 30
+3444, 31
+31,3444
+
+Size 1000 ; Density 0.2 ; Iteration 7 :
+Creating initial poblation: 
+2, 27
+8, 28
+10, 29
+Starting with Evolutive Algorithm: 
+299, 30
+1600, 31
+31,1600
+
+Size 1000 ; Density 0.2 ; Iteration 8 :
+Creating initial poblation: 
+2, 25
+4, 27
+16, 28
+Starting with Evolutive Algorithm: 
+1206, 29
+1520, 30
+7091, 31
+31,7091
+
+Size 1000 ; Density 0.2 ; Iteration 9 :
+Creating initial poblation: 
+2, 26
+10, 27
+12, 30
+Starting with Evolutive Algorithm: 
+354, 31
+2115, 32
+32,2115
+
+Size 1000 ; Density 0.2 ; Iteration 10 :
+Creating initial poblation: 
+2, 27
+4, 28
+24, 29
+Starting with Evolutive Algorithm: 
+1653, 31
+4964, 32
+32,4964
+
+Size 1000 ; Density 0.2 ; Iteration 11 :
+Creating initial poblation: 
+2, 28
+12, 29
+14, 31
+Starting with Evolutive Algorithm: 
+4971, 32
+32,4971
+
+Size 1000 ; Density 0.2 ; Iteration 12 :
+Creating initial poblation: 
+2, 28
+14, 30
+Starting with Evolutive Algorithm: 
+2067, 31
+31,2067
+
+Size 1000 ; Density 0.2 ; Iteration 13 :
+Creating initial poblation: 
+2, 27
+12, 28
+20, 29
+Starting with Evolutive Algorithm: 
+91, 31
+31,91
+
+Size 1000 ; Density 0.2 ; Iteration 14 :
+Creating initial poblation: 
+2, 24
+4, 27
+14, 29
+Starting with Evolutive Algorithm: 
+1319, 31
+31,1319
+
+Size 1000 ; Density 0.2 ; Iteration 15 :
+Creating initial poblation: 
+2, 24
+4, 25
+8, 27
+12, 28
+Starting with Evolutive Algorithm: 
+201, 30
+1951, 32
+6484, 34
+34,6484
+
+Size 1000 ; Density 0.2 ; Iteration 16 :
+Creating initial poblation: 
+2, 27
+6, 29
+30, 30
+Starting with Evolutive Algorithm: 
+3875, 31
+9588, 32
+32,9588
+
+Size 1000 ; Density 0.2 ; Iteration 17 :
+Creating initial poblation: 
+2, 27
+22, 28
+Starting with Evolutive Algorithm: 
+67, 29
+366, 30
+5640, 31
+6081, 32
+32,6081
+
+Size 1000 ; Density 0.2 ; Iteration 18 :
+Creating initial poblation: 
+2, 25
+4, 26
+6, 28
+22, 30
+Starting with Evolutive Algorithm: 
+5105, 31
+31,5105
+
+Size 1000 ; Density 0.2 ; Iteration 19 :
+Creating initial poblation: 
+2, 24
+4, 25
+10, 27
+18, 28
+Starting with Evolutive Algorithm: 
+223, 29
+1746, 30
+30,1746
+
+Size 1000 ; Density 0.2 ; Iteration 20 :
+Creating initial poblation: 
+2, 29
+10, 30
+38, 31
+Starting with Evolutive Algorithm: 
+31,2
+
+Size 1000 ; Density 0.2 ; Iteration 21 :
+Creating initial poblation: 
+2, 27
+20, 28
+40, 30
+Starting with Evolutive Algorithm: 
+8467, 31
+31,8467
+
+Size 1000 ; Density 0.2 ; Iteration 22 :
+Creating initial poblation: 
+2, 27
+6, 29
+Starting with Evolutive Algorithm: 
+930, 31
+31,930
+
+Size 1000 ; Density 0.2 ; Iteration 23 :
+Creating initial poblation: 
+2, 29
+32, 30
+Starting with Evolutive Algorithm: 
+1791, 31
+4906, 32
+32,4906
+
+Size 1000 ; Density 0.2 ; Iteration 24 :
+Creating initial poblation: 
+2, 27
+4, 30
+Starting with Evolutive Algorithm: 
+30,2
+
+Size 1000 ; Density 0.2 ; Iteration 25 :
+Creating initial poblation: 
+2, 27
+6, 28
+12, 29
+Starting with Evolutive Algorithm: 
+546, 30
+1215, 31
+31,1215
+
+Size 1000 ; Density 0.2 ; Iteration 26 :
+Creating initial poblation: 
+2, 30
+Starting with Evolutive Algorithm: 
+2473, 32
+32,2473
+
+Size 1000 ; Density 0.2 ; Iteration 27 :
+Creating initial poblation: 
+2, 26
+4, 27
+8, 31
+Starting with Evolutive Algorithm: 
+8933, 32
+32,8933
+
+Size 1000 ; Density 0.2 ; Iteration 28 :
+Creating initial poblation: 
+2, 27
+14, 28
+Starting with Evolutive Algorithm: 
+66, 29
+452, 30
+2523, 31
+31,2523
+
+Size 1000 ; Density 0.2 ; Iteration 29 :
+Creating initial poblation: 
+2, 27
+4, 28
+14, 31
+Starting with Evolutive Algorithm: 
+8256, 32
+32,8256
+
+Size 1000 ; Density 0.2 ; Iteration 30 :
+Creating initial poblation: 
+2, 28
+10, 29
+Starting with Evolutive Algorithm: 
+326, 30
+1890, 31
+3313, 32
+32,3313
+
+Size 1000 ; Density 0.3 ; Iteration 1 :
+Creating initial poblation: 
+1, 17
+2, 18
+4, 20
+Starting with Evolutive Algorithm: 
+2579, 22
+22,2579
+
+Size 1000 ; Density 0.3 ; Iteration 2 :
+Creating initial poblation: 
+1, 17
+3, 19
+12, 20
+Starting with Evolutive Algorithm: 
+1641, 21
+21,1641
+
+Size 1000 ; Density 0.3 ; Iteration 3 :
+Creating initial poblation: 
+1, 19
+4, 20
+Starting with Evolutive Algorithm: 
+341, 21
+8587, 23
+23,8587
+
+Size 1000 ; Density 0.3 ; Iteration 4 :
+Creating initial poblation: 
+1, 19
+13, 20
+Starting with Evolutive Algorithm: 
+273, 21
+21,273
+
+Size 1000 ; Density 0.3 ; Iteration 5 :
+Creating initial poblation: 
+1, 17
+2, 19
+6, 20
+Starting with Evolutive Algorithm: 
+711, 21
+3893, 22
+22,3893
+
+Size 1000 ; Density 0.3 ; Iteration 6 :
+Creating initial poblation: 
+1, 16
+2, 20
+Starting with Evolutive Algorithm: 
+5856, 21
+21,5856
+
+Size 1000 ; Density 0.3 ; Iteration 7 :
+Creating initial poblation: 
+1, 18
+5, 19
+13, 20
+Starting with Evolutive Algorithm: 
+971, 21
+2775, 23
+23,2775
+
+Size 1000 ; Density 0.3 ; Iteration 8 :
+Creating initial poblation: 
+1, 17
+2, 18
+4, 19
+5, 20
+15, 21
+Starting with Evolutive Algorithm: 
+21,1
+
+Size 1000 ; Density 0.3 ; Iteration 9 :
+Creating initial poblation: 
+1, 18
+3, 21
+Starting with Evolutive Algorithm: 
+2902, 23
+23,2902
+
+Size 1000 ; Density 0.3 ; Iteration 10 :
+Creating initial poblation: 
+1, 19
+Starting with Evolutive Algorithm: 
+200, 20
+1644, 21
+21,1644
+
+Size 1000 ; Density 0.3 ; Iteration 11 :
+Creating initial poblation: 
+1, 16
+2, 19
+4, 20
+Starting with Evolutive Algorithm: 
+2774, 21
+21,2774
+
+Size 1000 ; Density 0.3 ; Iteration 12 :
+Creating initial poblation: 
+1, 18
+2, 19
+18, 20
+Starting with Evolutive Algorithm: 
+2157, 21
+21,2157
+
+Size 1000 ; Density 0.3 ; Iteration 13 :
+Creating initial poblation: 
+1, 18
+2, 19
+5, 20
+Starting with Evolutive Algorithm: 
+1112, 21
+4328, 23
+23,4328
+
+Size 1000 ; Density 0.3 ; Iteration 14 :
+Creating initial poblation: 
+1, 18
+3, 19
+Starting with Evolutive Algorithm: 
+934, 20
+1691, 21
+7679, 22
+22,7679
+
+Size 1000 ; Density 0.3 ; Iteration 15 :
+Creating initial poblation: 
+1, 16
+2, 17
+6, 19
+10, 20
+Starting with Evolutive Algorithm: 
+203, 22
+22,203
+
+Size 1000 ; Density 0.3 ; Iteration 16 :
+Creating initial poblation: 
+1, 17
+2, 19
+5, 20
+14, 21
+Starting with Evolutive Algorithm: 
+584, 22
+22,584
+
+Size 1000 ; Density 0.3 ; Iteration 17 :
+Creating initial poblation: 
+1, 18
+2, 20
+Starting with Evolutive Algorithm: 
+505, 21
+3386, 22
+22,3386
+
+Size 1000 ; Density 0.3 ; Iteration 18 :
+Creating initial poblation: 
+1, 17
+3, 18
+4, 20
+Starting with Evolutive Algorithm: 
+1620, 21
+6745, 22
+22,6745
+
+Size 1000 ; Density 0.3 ; Iteration 19 :
+Creating initial poblation: 
+1, 16
+2, 17
+3, 18
+5, 19
+Starting with Evolutive Algorithm: 
+288, 20
+675, 21
+8137, 22
+22,8137
+
+Size 1000 ; Density 0.3 ; Iteration 20 :
+Creating initial poblation: 
+1, 17
+2, 19
+Starting with Evolutive Algorithm: 
+651, 21
+21,651
+
+Size 1000 ; Density 0.3 ; Iteration 21 :
+Creating initial poblation: 
+1, 18
+2, 19
+Starting with Evolutive Algorithm: 
+665, 20
+2498, 21
+21,2498
+
+Size 1000 ; Density 0.3 ; Iteration 22 :
+Creating initial poblation: 
+1, 18
+2, 19
+7, 20
+Starting with Evolutive Algorithm: 
+1199, 21
+21,1199
+
+Size 1000 ; Density 0.3 ; Iteration 23 :
+Creating initial poblation: 
+1, 15
+2, 18
+5, 20
+Starting with Evolutive Algorithm: 
+3303, 21
+7865, 22
+22,7865
+
+Size 1000 ; Density 0.3 ; Iteration 24 :
+Creating initial poblation: 
+1, 16
+2, 17
+3, 18
+4, 19
+Starting with Evolutive Algorithm: 
+631, 20
+829, 21
+8136, 22
+22,8136
+
+Size 1000 ; Density 0.3 ; Iteration 25 :
+Creating initial poblation: 
+1, 19
+15, 20
+Starting with Evolutive Algorithm: 
+1018, 21
+21,1018
+
+Size 1000 ; Density 0.3 ; Iteration 26 :
+Creating initial poblation: 
+1, 18
+2, 19
+4, 20
+Starting with Evolutive Algorithm: 
+119, 21
+732, 24
+24,732
+
+Size 1000 ; Density 0.3 ; Iteration 27 :
+Creating initial poblation: 
+1, 17
+3, 18
+7, 20
+Starting with Evolutive Algorithm: 
+1908, 21
+2201, 22
+22,2201
+
+Size 1000 ; Density 0.3 ; Iteration 28 :
+Creating initial poblation: 
+1, 17
+2, 18
+9, 19
+Starting with Evolutive Algorithm: 
+1213, 20
+8024, 21
+21,8024
+
+Size 1000 ; Density 0.3 ; Iteration 29 :
+Creating initial poblation: 
+1, 18
+9, 20
+Starting with Evolutive Algorithm: 
+1431, 21
+21,1431
+
+Size 1000 ; Density 0.3 ; Iteration 30 :
+Creating initial poblation: 
+1, 17
+2, 18
+3, 19
+Starting with Evolutive Algorithm: 
+147, 20
+775, 21
+21,775
+
+Size 1000 ; Density 0.4 ; Iteration 1 :
+Creating initial poblation: 
+1, 12
+2, 13
+3, 14
+5, 15
+12, 16
+Starting with Evolutive Algorithm: 
+16,1
+
+Size 1000 ; Density 0.4 ; Iteration 2 :
+Creating initial poblation: 
+1, 13
+3, 14
+14, 15
+Starting with Evolutive Algorithm: 
+151, 16
+1931, 17
+17,1931
+
+Size 1000 ; Density 0.4 ; Iteration 3 :
+Creating initial poblation: 
+1, 16
+Starting with Evolutive Algorithm: 
+16,1
+
+Size 1000 ; Density 0.4 ; Iteration 4 :
+Creating initial poblation: 
+1, 13
+5, 15
+Starting with Evolutive Algorithm: 
+6254, 16
+16,6254
+
+Size 1000 ; Density 0.4 ; Iteration 5 :
+Creating initial poblation: 
+1, 12
+2, 14
+Starting with Evolutive Algorithm: 
+192, 15
+1950, 16
+16,1950
+
+Size 1000 ; Density 0.4 ; Iteration 6 :
+Creating initial poblation: 
+1, 13
+2, 14
+9, 15
+Starting with Evolutive Algorithm: 
+86, 16
+6459, 17
+7841, 18
+18,7841
+
+Size 1000 ; Density 0.4 ; Iteration 7 :
+Creating initial poblation: 
+1, 13
+4, 14
+13, 15
+Starting with Evolutive Algorithm: 
+614, 16
+16,614
+
+Size 1000 ; Density 0.4 ; Iteration 8 :
+Creating initial poblation: 
+1, 13
+3, 15
+Starting with Evolutive Algorithm: 
+4028, 16
+4462, 17
+17,4462
+
+Size 1000 ; Density 0.4 ; Iteration 9 :
+Creating initial poblation: 
+1, 13
+6, 15
+Starting with Evolutive Algorithm: 
+552, 16
+6528, 17
+17,6528
+
+Size 1000 ; Density 0.4 ; Iteration 10 :
+Creating initial poblation: 
+1, 12
+2, 14
+Starting with Evolutive Algorithm: 
+408, 15
+1937, 16
+16,1937
+
+Size 1000 ; Density 0.4 ; Iteration 11 :
+Creating initial poblation: 
+1, 14
+3, 15
+Starting with Evolutive Algorithm: 
+423, 16
+16,423
+
+Size 1000 ; Density 0.4 ; Iteration 12 :
+Creating initial poblation: 
+1, 12
+2, 13
+4, 15
+Starting with Evolutive Algorithm: 
+2472, 16
+16,2472
+
+Size 1000 ; Density 0.4 ; Iteration 13 :
+Creating initial poblation: 
+1, 13
+2, 14
+8, 16
+Starting with Evolutive Algorithm: 
+16,1
+
+Size 1000 ; Density 0.4 ; Iteration 14 :
+Creating initial poblation: 
+1, 12
+2, 14
+Starting with Evolutive Algorithm: 
+884, 15
+2186, 16
+16,2186
+
+Size 1000 ; Density 0.4 ; Iteration 15 :
+Creating initial poblation: 
+1, 11
+2, 13
+4, 14
+Starting with Evolutive Algorithm: 
+95, 15
+2299, 16
+16,2299
+
+Size 1000 ; Density 0.4 ; Iteration 16 :
+Creating initial poblation: 
+1, 14
+4, 15
+Starting with Evolutive Algorithm: 
+210, 16
+16,210
+
+Size 1000 ; Density 0.4 ; Iteration 17 :
+Creating initial poblation: 
+1, 14
+4, 16
+Starting with Evolutive Algorithm: 
+3633, 17
+17,3633
+
+Size 1000 ; Density 0.4 ; Iteration 18 :
+Creating initial poblation: 
+1, 16
+Starting with Evolutive Algorithm: 
+3320, 17
+17,3320
+
+Size 1000 ; Density 0.4 ; Iteration 19 :
+Creating initial poblation: 
+1, 13
+3, 14
+Starting with Evolutive Algorithm: 
+48, 15
+886, 16
+16,886
+
+Size 1000 ; Density 0.4 ; Iteration 20 :
+Creating initial poblation: 
+1, 14
+9, 15
+Starting with Evolutive Algorithm: 
+1286, 16
+16,1286
+
+Size 1000 ; Density 0.4 ; Iteration 21 :
+Creating initial poblation: 
+1, 13
+3, 15
+Starting with Evolutive Algorithm: 
+3324, 16
+16,3324
+
+Size 1000 ; Density 0.4 ; Iteration 22 :
+Creating initial poblation: 
+1, 14
+2, 16
+Starting with Evolutive Algorithm: 
+16,1
+
+Size 1000 ; Density 0.4 ; Iteration 23 :
+Creating initial poblation: 
+1, 12
+3, 13
+6, 14
+17, 15
+Starting with Evolutive Algorithm: 
+210, 16
+16,210
+
+Size 1000 ; Density 0.4 ; Iteration 24 :
+Creating initial poblation: 
+1, 13
+4, 14
+18, 15
+Starting with Evolutive Algorithm: 
+3541, 16
+16,3541
+
+Size 1000 ; Density 0.4 ; Iteration 25 :
+Creating initial poblation: 
+1, 13
+3, 14
+13, 15
+Starting with Evolutive Algorithm: 
+533, 16
+16,533
+
+Size 1000 ; Density 0.4 ; Iteration 26 :
+Creating initial poblation: 
+1, 14
+Starting with Evolutive Algorithm: 
+524, 15
+15,524
+
+Size 1000 ; Density 0.4 ; Iteration 27 :
+Creating initial poblation: 
+1, 15
+Starting with Evolutive Algorithm: 
+2542, 16
+16,2542
+
+Size 1000 ; Density 0.4 ; Iteration 28 :
+Creating initial poblation: 
+1, 13
+2, 14
+15, 15
+Starting with Evolutive Algorithm: 
+746, 16
+16,746
+
+Size 1000 ; Density 0.4 ; Iteration 29 :
+Creating initial poblation: 
+1, 12
+2, 13
+3, 14
+11, 16
+Starting with Evolutive Algorithm: 
+2034, 17
+17,2034
+
+Size 1000 ; Density 0.4 ; Iteration 30 :
+Creating initial poblation: 
+1, 14
+4, 15
+Starting with Evolutive Algorithm: 
+1494, 16
+16,1494
+
+Size 1000 ; Density 0.5 ; Iteration 1 :
+Creating initial poblation: 
+1, 10
+2, 12
+Starting with Evolutive Algorithm: 
+2176, 13
+13,2176
+
+Size 1000 ; Density 0.5 ; Iteration 2 :
+Creating initial poblation: 
+0, 9
+1, 11
+2, 12
+Starting with Evolutive Algorithm: 
+5098, 13
+13,5098
+
+Size 1000 ; Density 0.5 ; Iteration 3 :
+Creating initial poblation: 
+1, 11
+Starting with Evolutive Algorithm: 
+363, 12
+9118, 13
+13,9118
+
+Size 1000 ; Density 0.5 ; Iteration 4 :
+Creating initial poblation: 
+1, 10
+2, 11
+Starting with Evolutive Algorithm: 
+1022, 12
+1420, 13
+13,1420
+
+Size 1000 ; Density 0.5 ; Iteration 5 :
+Creating initial poblation: 
+1, 10
+4, 11
+Starting with Evolutive Algorithm: 
+426, 12
+12,426
+
+Size 1000 ; Density 0.5 ; Iteration 6 :
+Creating initial poblation: 
+1, 11
+7, 12
+Starting with Evolutive Algorithm: 
+12,1
+
+Size 1000 ; Density 0.5 ; Iteration 7 :
+Creating initial poblation: 
+1, 11
+Starting with Evolutive Algorithm: 
+491, 12
+12,491
+
+Size 1000 ; Density 0.5 ; Iteration 8 :
+Creating initial poblation: 
+1, 11
+2, 12
+Starting with Evolutive Algorithm: 
+12,1
+
+Size 1000 ; Density 0.5 ; Iteration 9 :
+Creating initial poblation: 
+1, 10
+2, 11
+Starting with Evolutive Algorithm: 
+174, 12
+481, 13
+13,481
+
+Size 1000 ; Density 0.5 ; Iteration 10 :
+Creating initial poblation: 
+1, 10
+2, 11
+Starting with Evolutive Algorithm: 
+340, 12
+1410, 13
+13,1410
+
+Size 1000 ; Density 0.5 ; Iteration 11 :
+Creating initial poblation: 
+0, 8
+0, 10
+1, 11
+Starting with Evolutive Algorithm: 
+952, 12
+12,952
+
+Size 1000 ; Density 0.5 ; Iteration 12 :
+Creating initial poblation: 
+0, 10
+2, 11
+Starting with Evolutive Algorithm: 
+1808, 12
+2569, 13
+13,2569
+
+Size 1000 ; Density 0.5 ; Iteration 13 :
+Creating initial poblation: 
+1, 10
+2, 12
+Starting with Evolutive Algorithm: 
+12,1
+
+Size 1000 ; Density 0.5 ; Iteration 14 :
+Creating initial poblation: 
+1, 11
+7, 12
+Starting with Evolutive Algorithm: 
+2849, 13
+13,2849
+
+Size 1000 ; Density 0.5 ; Iteration 15 :
+Creating initial poblation: 
+1, 12
+Starting with Evolutive Algorithm: 
+6345, 13
+13,6345
+
+Size 1000 ; Density 0.5 ; Iteration 16 :
+Creating initial poblation: 
+1, 10
+2, 11
+Starting with Evolutive Algorithm: 
+1627, 12
+3082, 13
+13,3082
+
+Size 1000 ; Density 0.5 ; Iteration 17 :
+Creating initial poblation: 
+0, 9
+0, 10
+1, 11
+4, 12
+Starting with Evolutive Algorithm: 
+2036, 13
+13,2036
+
+Size 1000 ; Density 0.5 ; Iteration 18 :
+Creating initial poblation: 
+1, 13
+Starting with Evolutive Algorithm: 
+13,1
+
+Size 1000 ; Density 0.5 ; Iteration 19 :
+Creating initial poblation: 
+1, 10
+3, 11
+Starting with Evolutive Algorithm: 
+673, 12
+1642, 13
+13,1642
+
+Size 1000 ; Density 0.5 ; Iteration 20 :
+Creating initial poblation: 
+1, 12
+Starting with Evolutive Algorithm: 
+2123, 13
+13,2123
+
+Size 1000 ; Density 0.5 ; Iteration 21 :
+Creating initial poblation: 
+0, 10
+2, 11
+5, 12
+Starting with Evolutive Algorithm: 
+12,0
+
+Size 1000 ; Density 0.5 ; Iteration 22 :
+Creating initial poblation: 
+1, 10
+2, 11
+5, 12
+Starting with Evolutive Algorithm: 
+5663, 13
+13,5663
+
+Size 1000 ; Density 0.5 ; Iteration 23 :
+Creating initial poblation: 
+1, 11
+Starting with Evolutive Algorithm: 
+1123, 12
+6482, 13
+13,6482
+
+Size 1000 ; Density 0.5 ; Iteration 24 :
+Creating initial poblation: 
+1, 10
+2, 11
+Starting with Evolutive Algorithm: 
+628, 12
+12,628
+
+Size 1000 ; Density 0.5 ; Iteration 25 :
+Creating initial poblation: 
+1, 10
+2, 11
+12, 13
+Starting with Evolutive Algorithm: 
+13,1
+
+Size 1000 ; Density 0.5 ; Iteration 26 :
+Creating initial poblation: 
+0, 9
+0, 10
+1, 11
+Starting with Evolutive Algorithm: 
+274, 12
+7411, 13
+13,7411
+
+Size 1000 ; Density 0.5 ; Iteration 27 :
+Creating initial poblation: 
+1, 11
+Starting with Evolutive Algorithm: 
+499, 12
+2203, 14
+14,2203
+
+Size 1000 ; Density 0.5 ; Iteration 28 :
+Creating initial poblation: 
+1, 11
+6, 12
+Starting with Evolutive Algorithm: 
+5694, 13
+13,5694
+
+Size 1000 ; Density 0.5 ; Iteration 29 :
+Creating initial poblation: 
+1, 11
+5, 12
+Starting with Evolutive Algorithm: 
+12,1
+
+Size 1000 ; Density 0.5 ; Iteration 30 :
+Creating initial poblation: 
+1, 11
+Starting with Evolutive Algorithm: 
+225, 12
+2750, 13
+13,2750
+
+Size 1000 ; Density 0.6 ; Iteration 1 :
+Creating initial poblation: 
+0, 7
+0, 9
+Starting with Evolutive Algorithm: 
+4644, 10
+10,4644
+
+Size 1000 ; Density 0.6 ; Iteration 2 :
+Creating initial poblation: 
+0, 9
+Starting with Evolutive Algorithm: 
+1322, 10
+10,1322
+
+Size 1000 ; Density 0.6 ; Iteration 3 :
+Creating initial poblation: 
+0, 7
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 4 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+102, 10
+10,102
+
+Size 1000 ; Density 0.6 ; Iteration 5 :
+Creating initial poblation: 
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+408, 11
+11,408
+
+Size 1000 ; Density 0.6 ; Iteration 6 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+107, 10
+5038, 11
+11,5038
+
+Size 1000 ; Density 0.6 ; Iteration 7 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+1075, 10
+10,1075
+
+Size 1000 ; Density 0.6 ; Iteration 8 :
+Creating initial poblation: 
+0, 7
+0, 9
+Starting with Evolutive Algorithm: 
+711, 10
+10,711
+
+Size 1000 ; Density 0.6 ; Iteration 9 :
+Creating initial poblation: 
+0, 7
+0, 9
+Starting with Evolutive Algorithm: 
+570, 10
+10,570
+
+Size 1000 ; Density 0.6 ; Iteration 10 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+248, 10
+10,248
+
+Size 1000 ; Density 0.6 ; Iteration 11 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+147, 10
+10,147
+
+Size 1000 ; Density 0.6 ; Iteration 12 :
+Creating initial poblation: 
+0, 7
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+3966, 11
+11,3966
+
+Size 1000 ; Density 0.6 ; Iteration 13 :
+Creating initial poblation: 
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 14 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+5762, 10
+10,5762
+
+Size 1000 ; Density 0.6 ; Iteration 15 :
+Creating initial poblation: 
+0, 8
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 16 :
+Creating initial poblation: 
+0, 7
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 17 :
+Creating initial poblation: 
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 18 :
+Creating initial poblation: 
+0, 7
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 19 :
+Creating initial poblation: 
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 20 :
+Creating initial poblation: 
+0, 7
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 21 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+575, 10
+10,575
+
+Size 1000 ; Density 0.6 ; Iteration 22 :
+Creating initial poblation: 
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.6 ; Iteration 23 :
+Creating initial poblation: 
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+9533, 11
+11,9533
+
+Size 1000 ; Density 0.6 ; Iteration 24 :
+Creating initial poblation: 
+0, 9
+Starting with Evolutive Algorithm: 
+1858, 10
+10,1858
+
+Size 1000 ; Density 0.6 ; Iteration 25 :
+Creating initial poblation: 
+0, 7
+0, 9
+Starting with Evolutive Algorithm: 
+4327, 10
+10,4327
+
+Size 1000 ; Density 0.6 ; Iteration 26 :
+Creating initial poblation: 
+0, 7
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+820, 10
+10,820
+
+Size 1000 ; Density 0.6 ; Iteration 27 :
+Creating initial poblation: 
+0, 7
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+999, 10
+9312, 11
+11,9312
+
+Size 1000 ; Density 0.6 ; Iteration 28 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+495, 10
+10,495
+
+Size 1000 ; Density 0.6 ; Iteration 29 :
+Creating initial poblation: 
+0, 8
+0, 9
+Starting with Evolutive Algorithm: 
+2612, 10
+10,2612
+
+Size 1000 ; Density 0.6 ; Iteration 30 :
+Creating initial poblation: 
+0, 8
+0, 9
+0, 10
+Starting with Evolutive Algorithm: 
+10,0
+
+Size 1000 ; Density 0.7 ; Iteration 1 :
+Creating initial poblation: 
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+1001, 8
+8,1001
+
+Size 1000 ; Density 0.7 ; Iteration 2 :
+Creating initial poblation: 
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 3 :
+Creating initial poblation: 
+0, 6
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 4 :
+Creating initial poblation: 
+0, 7
+Starting with Evolutive Algorithm: 
+1310, 8
+8,1310
+
+Size 1000 ; Density 0.7 ; Iteration 5 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 6 :
+Creating initial poblation: 
+0, 6
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 7 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 8 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 9 :
+Creating initial poblation: 
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 10 :
+Creating initial poblation: 
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+5638, 8
+8,5638
+
+Size 1000 ; Density 0.7 ; Iteration 11 :
+Creating initial poblation: 
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 12 :
+Creating initial poblation: 
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+503, 8
+8,503
+
+Size 1000 ; Density 0.7 ; Iteration 13 :
+Creating initial poblation: 
+0, 6
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 14 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 15 :
+Creating initial poblation: 
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 16 :
+Creating initial poblation: 
+0, 6
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 17 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 18 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 19 :
+Creating initial poblation: 
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 20 :
+Creating initial poblation: 
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+514, 8
+5679, 9
+9,5679
+
+Size 1000 ; Density 0.7 ; Iteration 21 :
+Creating initial poblation: 
+0, 7
+Starting with Evolutive Algorithm: 
+983, 8
+8,983
+
+Size 1000 ; Density 0.7 ; Iteration 22 :
+Creating initial poblation: 
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+921, 8
+8,921
+
+Size 1000 ; Density 0.7 ; Iteration 23 :
+Creating initial poblation: 
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 24 :
+Creating initial poblation: 
+0, 7
+Starting with Evolutive Algorithm: 
+335, 8
+8,335
+
+Size 1000 ; Density 0.7 ; Iteration 25 :
+Creating initial poblation: 
+0, 6
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 26 :
+Creating initial poblation: 
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+1893, 9
+9,1893
+
+Size 1000 ; Density 0.7 ; Iteration 27 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+5816, 9
+9,5816
+
+Size 1000 ; Density 0.7 ; Iteration 28 :
+Creating initial poblation: 
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 29 :
+Creating initial poblation: 
+0, 5
+0, 6
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.7 ; Iteration 30 :
+Creating initial poblation: 
+0, 7
+0, 8
+Starting with Evolutive Algorithm: 
+8,0
+
+Size 1000 ; Density 0.8 ; Iteration 1 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 2 :
+Creating initial poblation: 
+0, 5
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+7,0
+
+Size 1000 ; Density 0.8 ; Iteration 3 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6846, 7
+7,6846
+
+Size 1000 ; Density 0.8 ; Iteration 4 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 5 :
+Creating initial poblation: 
+0, 6
+Starting with Evolutive Algorithm: 
+9135, 7
+7,9135
+
+Size 1000 ; Density 0.8 ; Iteration 6 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+2232, 7
+7,2232
+
+Size 1000 ; Density 0.8 ; Iteration 7 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+246, 7
+7,246
+
+Size 1000 ; Density 0.8 ; Iteration 8 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+8655, 7
+7,8655
+
+Size 1000 ; Density 0.8 ; Iteration 9 :
+Creating initial poblation: 
+0, 4
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 10 :
+Creating initial poblation: 
+0, 5
+0, 7
+Starting with Evolutive Algorithm: 
+7,0
+
+Size 1000 ; Density 0.8 ; Iteration 11 :
+Creating initial poblation: 
+0, 6
+Starting with Evolutive Algorithm: 
+1872, 7
+7,1872
+
+Size 1000 ; Density 0.8 ; Iteration 12 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+1214, 7
+7,1214
+
+Size 1000 ; Density 0.8 ; Iteration 13 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 14 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 15 :
+Creating initial poblation: 
+0, 4
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+350, 7
+7,350
+
+Size 1000 ; Density 0.8 ; Iteration 16 :
+Creating initial poblation: 
+0, 6
+Starting with Evolutive Algorithm: 
+5656, 7
+7,5656
+
+Size 1000 ; Density 0.8 ; Iteration 17 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+438, 7
+7,438
+
+Size 1000 ; Density 0.8 ; Iteration 18 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+1983, 7
+7,1983
+
+Size 1000 ; Density 0.8 ; Iteration 19 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 20 :
+Creating initial poblation: 
+0, 5
+0, 6
+0, 7
+Starting with Evolutive Algorithm: 
+7,0
+
+Size 1000 ; Density 0.8 ; Iteration 21 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6603, 7
+7,6603
+
+Size 1000 ; Density 0.8 ; Iteration 22 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6339, 7
+7,6339
+
+Size 1000 ; Density 0.8 ; Iteration 23 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 24 :
+Creating initial poblation: 
+0, 4
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 25 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 26 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.8 ; Iteration 27 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+8166, 7
+7,8166
+
+Size 1000 ; Density 0.8 ; Iteration 28 :
+Creating initial poblation: 
+0, 6
+Starting with Evolutive Algorithm: 
+3150, 7
+7,3150
+
+Size 1000 ; Density 0.8 ; Iteration 29 :
+Creating initial poblation: 
+0, 6
+Starting with Evolutive Algorithm: 
+3186, 7
+7,3186
+
+Size 1000 ; Density 0.8 ; Iteration 30 :
+Creating initial poblation: 
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.9 ; Iteration 1 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 2 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 3 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 4 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 5 :
+Creating initial poblation: 
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 6 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 7 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 8 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 9 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 10 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 11 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 12 :
+Creating initial poblation: 
+0, 4
+Starting with Evolutive Algorithm: 
+373, 5
+5,373
+
+Size 1000 ; Density 0.9 ; Iteration 13 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 14 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 15 :
+Creating initial poblation: 
+0, 4
+Starting with Evolutive Algorithm: 
+1342, 5
+5,1342
+
+Size 1000 ; Density 0.9 ; Iteration 16 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 17 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 18 :
+Creating initial poblation: 
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 19 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 20 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 21 :
+Creating initial poblation: 
+0, 4
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.9 ; Iteration 22 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 23 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 24 :
+Creating initial poblation: 
+0, 3
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 25 :
+Creating initial poblation: 
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 26 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 27 :
+Creating initial poblation: 
+0, 3
+0, 4
+Starting with Evolutive Algorithm: 
+546, 5
+5,546
+
+Size 1000 ; Density 0.9 ; Iteration 28 :
+Creating initial poblation: 
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 1000 ; Density 0.9 ; Iteration 29 :
+Creating initial poblation: 
+0, 4
+0, 5
+0, 6
+Starting with Evolutive Algorithm: 
+6,0
+
+Size 1000 ; Density 0.9 ; Iteration 30 :
+Creating initial poblation: 
+0, 4
+0, 5
+Starting with Evolutive Algorithm: 
+5,0
+
+Size 2000 ; Density 0.1 ; Iteration 1 :
+Creating initial poblation: 
+9, 57
+100, 60
+Starting with Evolutive Algorithm: 
+637, 61
+6669, 62
+62,6669
+
+Size 2000 ; Density 0.1 ; Iteration 2 :
+Creating initial poblation: 
+9, 53
+19, 59
+Starting with Evolutive Algorithm: 
+5901, 60
+60,5901
+
+Size 2000 ; Density 0.1 ; Iteration 3 :
+Creating initial poblation: 
+9, 55
+18, 56
+126, 57
+Starting with Evolutive Algorithm: 
+634, 58
+997, 59
+2256, 62
+62,2256
+
+Size 2000 ; Density 0.1 ; Iteration 4 :
+Creating initial poblation: 
+9, 52
+18, 54
+27, 55
+36, 58
+Starting with Evolutive Algorithm: 
+1063, 60
+2832, 62
+62,2832
+
+Size 2000 ; Density 0.1 ; Iteration 5 :
+Creating initial poblation: 
+9, 55
+18, 58
+181, 62
+Starting with Evolutive Algorithm: 
+62,9
+
+Size 2000 ; Density 0.1 ; Iteration 6 :
+Creating initial poblation: 
+9, 55
+28, 60
+Starting with Evolutive Algorithm: 
+5298, 63
+63,5298
+
+Size 2000 ; Density 0.1 ; Iteration 7 :
+Creating initial poblation: 
+9, 55
+36, 57
+72, 58
+Starting with Evolutive Algorithm: 
+3421, 59
+59,3421
+
+Size 2000 ; Density 0.1 ; Iteration 8 :
+Creating initial poblation: 
+9, 48
+18, 50
+27, 55
+36, 58
+171, 59
+Starting with Evolutive Algorithm: 
+2543, 61
+61,2543
+
+Size 2000 ; Density 0.1 ; Iteration 9 :
+Creating initial poblation: 
+9, 57
+18, 60
+Starting with Evolutive Algorithm: 
+5808, 62
+62,5808
+
+Size 2000 ; Density 0.1 ; Iteration 10 :
+Creating initial poblation: 
+9, 54
+36, 57
+164, 59
+Starting with Evolutive Algorithm: 
+2622, 61
+61,2622
+
+Size 2000 ; Density 0.1 ; Iteration 11 :
+Creating initial poblation: 
+9, 57
+Starting with Evolutive Algorithm: 
+1214, 58
+3637, 59
+7031, 61
+61,7031
+
+Size 2000 ; Density 0.1 ; Iteration 12 :
+Creating initial poblation: 
+9, 54
+18, 60
+Starting with Evolutive Algorithm: 
+7512, 62
+62,7512
+
+Size 2000 ; Density 0.1 ; Iteration 13 :
+Creating initial poblation: 
+9, 58
+172, 59
+181, 61
+Starting with Evolutive Algorithm: 
+4854, 63
+63,4854
+
+Size 2000 ; Density 0.1 ; Iteration 14 :
+Creating initial poblation: 
+9, 54
+18, 55
+63, 57
+136, 59
+Starting with Evolutive Algorithm: 
+2549, 60
+3056, 62
+62,3056
+
+Size 2000 ; Density 0.1 ; Iteration 15 :
+Creating initial poblation: 
+9, 57
+73, 59
+Starting with Evolutive Algorithm: 
+1876, 61
+61,1876
+
+Size 2000 ; Density 0.1 ; Iteration 16 :
+Creating initial poblation: 
+9, 58
+172, 61
+Starting with Evolutive Algorithm: 
+61,9
+
+Size 2000 ; Density 0.1 ; Iteration 17 :
+Creating initial poblation: 
+9, 58
+18, 60
+Starting with Evolutive Algorithm: 
+2876, 62
+62,2876
+
+Size 2000 ; Density 0.1 ; Iteration 18 :
+Creating initial poblation: 
+10, 58
+38, 59
+Starting with Evolutive Algorithm: 
+1140, 60
+7167, 61
+61,7167
+
+Size 2000 ; Density 0.1 ; Iteration 19 :
+Creating initial poblation: 
+10, 61
+Starting with Evolutive Algorithm: 
+61,10
+
+Size 2000 ; Density 0.1 ; Iteration 20 :
+Creating initial poblation: 
+9, 52
+18, 57
+28, 60
+Starting with Evolutive Algorithm: 
+5405, 63
+63,5405
+
+Size 2000 ; Density 0.1 ; Iteration 21 :
+Creating initial poblation: 
+9, 55
+63, 56
+81, 57
+108, 58
+Starting with Evolutive Algorithm: 
+267, 60
+1119, 61
+61,1119
+
+Size 2000 ; Density 0.1 ; Iteration 22 :
+Creating initial poblation: 
+9, 56
+19, 58
+68, 59
+115, 60
+Starting with Evolutive Algorithm: 
+5142, 62
+62,5142
+
+Size 2000 ; Density 0.1 ; Iteration 23 :
+Creating initial poblation: 
+9, 53
+18, 59
+Starting with Evolutive Algorithm: 
+6687, 60
+60,6687
+
+Size 2000 ; Density 0.1 ; Iteration 24 :
+Creating initial poblation: 
+9, 56
+63, 57
+99, 59
+117, 60
+Starting with Evolutive Algorithm: 
+60,9
+
+Size 2000 ; Density 0.1 ; Iteration 25 :
+Creating initial poblation: 
+9, 54
+36, 55
+55, 60
+Starting with Evolutive Algorithm: 
+3584, 61
+61,3584
+
+Size 2000 ; Density 0.1 ; Iteration 26 :
+Creating initial poblation: 
+9, 51
+18, 59
+Starting with Evolutive Algorithm: 
+59,9
+
+Size 2000 ; Density 0.1 ; Iteration 27 :
+Creating initial poblation: 
+9, 53
+18, 60
+Starting with Evolutive Algorithm: 
+2741, 61
+7921, 62
+62,7921
+
+Size 2000 ; Density 0.1 ; Iteration 28 :
+Creating initial poblation: 
+9, 58
+63, 59
+Starting with Evolutive Algorithm: 
+9941, 60
+60,9941
+
+Size 2000 ; Density 0.1 ; Iteration 29 :
+Creating initial poblation: 
+9, 57
+27, 58
+Starting with Evolutive Algorithm: 
+2849, 60
+5827, 61
+61,5827
+
+Size 2000 ; Density 0.1 ; Iteration 30 :
+Creating initial poblation: 
+9, 57
+46, 59
+137, 60
+Starting with Evolutive Algorithm: 
+268, 62
+62,268
+
+Size 2000 ; Density 0.2 ; Iteration 1 :
+Creating initial poblation: 
+4, 30
+21, 31
+30, 32
+Starting with Evolutive Algorithm: 
+8932, 33
+33,8932
+
+Size 2000 ; Density 0.2 ; Iteration 2 :
+Creating initial poblation: 
+5, 29
+10, 30
+15, 32
+Starting with Evolutive Algorithm: 
+2116, 34
+34,2116
+
+Size 2000 ; Density 0.2 ; Iteration 3 :
+Creating initial poblation: 
+4, 29
+13, 33
+Starting with Evolutive Algorithm: 
+432, 34
+34,432
+
+Size 2000 ; Density 0.2 ; Iteration 4 :
+Creating initial poblation: 
+4, 28
+9, 31
+39, 32
+Starting with Evolutive Algorithm: 
+32,4
+
+Size 2000 ; Density 0.2 ; Iteration 5 :
+Creating initial poblation: 
+5, 32
+48, 33
+Starting with Evolutive Algorithm: 
+6337, 34
+34,6337
+
+Size 2000 ; Density 0.2 ; Iteration 6 :
+Creating initial poblation: 
+4, 29
+8, 31
+70, 32
+Starting with Evolutive Algorithm: 
+3386, 33
+33,3386
+
+Size 2000 ; Density 0.2 ; Iteration 7 :
+Creating initial poblation: 
+4, 25
+8, 31
+81, 32
+Starting with Evolutive Algorithm: 
+357, 33
+33,357
+
+Size 2000 ; Density 0.2 ; Iteration 8 :
+Creating initial poblation: 
+5, 29
+13, 30
+22, 31
+35, 32
+Starting with Evolutive Algorithm: 
+7282, 33
+33,7282
+
+Size 2000 ; Density 0.2 ; Iteration 9 :
+Creating initial poblation: 
+5, 27
+10, 31
+44, 33
+Starting with Evolutive Algorithm: 
+9223, 34
+34,9223
+
+Size 2000 ; Density 0.2 ; Iteration 10 :
+Creating initial poblation: 
+4, 28
+8, 32
+Starting with Evolutive Algorithm: 
+610, 33
+33,610
+
+Size 2000 ; Density 0.2 ; Iteration 11 :
+Creating initial poblation: 
+5, 32
+Starting with Evolutive Algorithm: 
+354, 33
+6171, 34
+34,6171
+
+Size 2000 ; Density 0.2 ; Iteration 12 :
+Creating initial poblation: 
+5, 31
+10, 32
+77, 33
+Starting with Evolutive Algorithm: 
+6082, 34
+34,6082
+
+Size 2000 ; Density 0.2 ; Iteration 13 :
+Creating initial poblation: 
+5, 30
+31, 31
+52, 32
+Starting with Evolutive Algorithm: 
+506, 33
+33,506
+
+Size 2000 ; Density 0.2 ; Iteration 14 :
+Creating initial poblation: 
+5, 29
+9, 30
+23, 31
+32, 32
+62, 33
+Starting with Evolutive Algorithm: 
+3298, 34
+34,3298
+
+Size 2000 ; Density 0.2 ; Iteration 15 :
+Creating initial poblation: 
+4, 28
+9, 31
+18, 32
+Starting with Evolutive Algorithm: 
+5274, 33
+33,5274
+
+Size 2000 ; Density 0.2 ; Iteration 16 :
+Creating initial poblation: 
+4, 29
+20, 30
+32, 31
+58, 33
+Starting with Evolutive Algorithm: 
+33,4
+
+Size 2000 ; Density 0.2 ; Iteration 17 :
+Creating initial poblation: 
+4, 28
+8, 30
+25, 31
+Starting with Evolutive Algorithm: 
+1870, 32
+4600, 34
+34,4600
+
+Size 2000 ; Density 0.2 ; Iteration 18 :
+Creating initial poblation: 
+4, 30
+9, 33
+Starting with Evolutive Algorithm: 
+33,4
+
+Size 2000 ; Density 0.2 ; Iteration 19 :
+Creating initial poblation: 
+5, 31
+42, 32
+Starting with Evolutive Algorithm: 
+32,5
+
+Size 2000 ; Density 0.2 ; Iteration 20 :
+Creating initial poblation: 
+4, 27
+8, 30
+37, 34
+Starting with Evolutive Algorithm: 
+34,4
+
+Size 2000 ; Density 0.2 ; Iteration 21 :
+Creating initial poblation: 
+4, 27
+8, 29
+20, 31
+Starting with Evolutive Algorithm: 
+1153, 32
+7109, 33
+33,7109
+
+Size 2000 ; Density 0.2 ; Iteration 22 :
+Creating initial poblation: 
+4, 28
+8, 29
+20, 31
+Starting with Evolutive Algorithm: 
+343, 32
+32,343
+
+Size 2000 ; Density 0.2 ; Iteration 23 :
+Creating initial poblation: 
+5, 30
+10, 31
+83, 32
+Starting with Evolutive Algorithm: 
+8256, 33
+33,8256
+
+Size 2000 ; Density 0.2 ; Iteration 24 :
+Creating initial poblation: 
+4, 30
+40, 31
+Starting with Evolutive Algorithm: 
+186, 32
+3169, 33
+33,3169
+
+Size 2000 ; Density 0.2 ; Iteration 25 :
+Creating initial poblation: 
+4, 29
+9, 32
+14, 33
+87, 34
+Starting with Evolutive Algorithm: 
+9734, 36
+36,9734
+
+Size 2000 ; Density 0.2 ; Iteration 26 :
+Creating initial poblation: 
+5, 31
+14, 32
+Starting with Evolutive Algorithm: 
+4333, 33
+33,4333
+
+Size 2000 ; Density 0.2 ; Iteration 27 :
+Creating initial poblation: 
+5, 31
+14, 33
+Starting with Evolutive Algorithm: 
+33,5
+
+Size 2000 ; Density 0.2 ; Iteration 28 :
+Creating initial poblation: 
+4, 30
+78, 31
+Starting with Evolutive Algorithm: 
+1162, 32
+3665, 33
+33,3665
+
+Size 2000 ; Density 0.2 ; Iteration 29 :
+Creating initial poblation: 
+4, 28
+8, 31
+25, 32
+67, 33
+Starting with Evolutive Algorithm: 
+33,4
+
+Size 2000 ; Density 0.2 ; Iteration 30 :
+Creating initial poblation: 
+4, 29
+8, 32
+Starting with Evolutive Algorithm: 
+8829, 33
+33,8829
+
+Size 2000 ; Density 0.3 ; Iteration 1 :
+Creating initial poblation: 
+3, 22
+Starting with Evolutive Algorithm: 
+618, 23
+1880, 24
+24,1880
+
+Size 2000 ; Density 0.3 ; Iteration 2 :
+Creating initial poblation: 
+3, 18
+6, 19
+9, 20
+12, 21
+36, 23
+Starting with Evolutive Algorithm: 
+23,3
+
+Size 2000 ; Density 0.3 ; Iteration 3 :
+Creating initial poblation: 
+3, 20
+12, 22
+27, 23
+Starting with Evolutive Algorithm: 
+23,3
+
+Size 2000 ; Density 0.3 ; Iteration 4 :
+Creating initial poblation: 
+3, 19
+9, 20
+12, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 5 :
+Creating initial poblation: 
+3, 18
+6, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 6 :
+Creating initial poblation: 
+3, 21
+57, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 7 :
+Creating initial poblation: 
+3, 19
+9, 20
+15, 21
+Starting with Evolutive Algorithm: 
+150, 24
+24,150
+
+Size 2000 ; Density 0.3 ; Iteration 8 :
+Creating initial poblation: 
+3, 21
+18, 22
+Starting with Evolutive Algorithm: 
+9664, 23
+23,9664
+
+Size 2000 ; Density 0.3 ; Iteration 9 :
+Creating initial poblation: 
+3, 20
+12, 21
+18, 22
+Starting with Evolutive Algorithm: 
+2135, 23
+23,2135
+
+Size 2000 ; Density 0.3 ; Iteration 10 :
+Creating initial poblation: 
+3, 20
+6, 21
+24, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 11 :
+Creating initial poblation: 
+3, 21
+Starting with Evolutive Algorithm: 
+2006, 22
+22,2006
+
+Size 2000 ; Density 0.3 ; Iteration 12 :
+Creating initial poblation: 
+3, 20
+18, 21
+36, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 13 :
+Creating initial poblation: 
+3, 19
+6, 21
+54, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 14 :
+Creating initial poblation: 
+3, 20
+18, 22
+Starting with Evolutive Algorithm: 
+2259, 23
+23,2259
+
+Size 2000 ; Density 0.3 ; Iteration 15 :
+Creating initial poblation: 
+3, 17
+6, 19
+9, 20
+24, 21
+33, 22
+Starting with Evolutive Algorithm: 
+5086, 23
+23,5086
+
+Size 2000 ; Density 0.3 ; Iteration 16 :
+Creating initial poblation: 
+3, 21
+54, 22
+Starting with Evolutive Algorithm: 
+4707, 24
+24,4707
+
+Size 2000 ; Density 0.3 ; Iteration 17 :
+Creating initial poblation: 
+3, 23
+Starting with Evolutive Algorithm: 
+23,3
+
+Size 2000 ; Density 0.3 ; Iteration 18 :
+Creating initial poblation: 
+3, 23
+Starting with Evolutive Algorithm: 
+23,3
+
+Size 2000 ; Density 0.3 ; Iteration 19 :
+Creating initial poblation: 
+3, 20
+15, 21
+21, 22
+Starting with Evolutive Algorithm: 
+6761, 23
+7510, 24
+24,7510
+
+Size 2000 ; Density 0.3 ; Iteration 20 :
+Creating initial poblation: 
+3, 20
+15, 21
+Starting with Evolutive Algorithm: 
+665, 22
+1099, 23
+23,1099
+
+Size 2000 ; Density 0.3 ; Iteration 21 :
+Creating initial poblation: 
+3, 19
+9, 20
+18, 21
+Starting with Evolutive Algorithm: 
+553, 22
+5437, 23
+23,5437
+
+Size 2000 ; Density 0.3 ; Iteration 22 :
+Creating initial poblation: 
+3, 20
+6, 24
+Starting with Evolutive Algorithm: 
+24,3
+
+Size 2000 ; Density 0.3 ; Iteration 23 :
+Creating initial poblation: 
+3, 19
+15, 21
+24, 24
+Starting with Evolutive Algorithm: 
+24,3
+
+Size 2000 ; Density 0.3 ; Iteration 24 :
+Creating initial poblation: 
+3, 19
+9, 21
+18, 23
+Starting with Evolutive Algorithm: 
+23,3
+
+Size 2000 ; Density 0.3 ; Iteration 25 :
+Creating initial poblation: 
+3, 19
+6, 22
+Starting with Evolutive Algorithm: 
+2258, 23
+8037, 24
+24,8037
+
+Size 2000 ; Density 0.3 ; Iteration 26 :
+Creating initial poblation: 
+3, 19
+12, 21
+15, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 27 :
+Creating initial poblation: 
+3, 18
+6, 22
+Starting with Evolutive Algorithm: 
+799, 23
+23,799
+
+Size 2000 ; Density 0.3 ; Iteration 28 :
+Creating initial poblation: 
+3, 18
+6, 19
+12, 20
+15, 21
+60, 22
+Starting with Evolutive Algorithm: 
+484, 23
+8615, 24
+24,8615
+
+Size 2000 ; Density 0.3 ; Iteration 29 :
+Creating initial poblation: 
+3, 20
+33, 21
+48, 22
+Starting with Evolutive Algorithm: 
+22,3
+
+Size 2000 ; Density 0.3 ; Iteration 30 :
+Creating initial poblation: 
+3, 20
+12, 21
+18, 22
+Starting with Evolutive Algorithm: 
+4036, 24
+24,4036
+
+Size 2000 ; Density 0.4 ; Iteration 1 :
+Creating initial poblation: 
+2, 14
+4, 15
+16, 16
+Starting with Evolutive Algorithm: 
+7434, 17
+17,7434
+
+Size 2000 ; Density 0.4 ; Iteration 2 :
+Creating initial poblation: 
+2, 15
+4, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 3 :
+Creating initial poblation: 
+2, 14
+6, 15
+8, 16
+Starting with Evolutive Algorithm: 
+1841, 17
+17,1841
+
+Size 2000 ; Density 0.4 ; Iteration 4 :
+Creating initial poblation: 
+2, 13
+4, 14
+6, 15
+8, 16
+Starting with Evolutive Algorithm: 
+1853, 17
+17,1853
+
+Size 2000 ; Density 0.4 ; Iteration 5 :
+Creating initial poblation: 
+2, 16
+Starting with Evolutive Algorithm: 
+8164, 17
+17,8164
+
+Size 2000 ; Density 0.4 ; Iteration 6 :
+Creating initial poblation: 
+2, 14
+10, 15
+12, 16
+Starting with Evolutive Algorithm: 
+2576, 17
+17,2576
+
+Size 2000 ; Density 0.4 ; Iteration 7 :
+Creating initial poblation: 
+2, 15
+14, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 8 :
+Creating initial poblation: 
+2, 15
+24, 16
+Starting with Evolutive Algorithm: 
+8506, 17
+17,8506
+
+Size 2000 ; Density 0.4 ; Iteration 9 :
+Creating initial poblation: 
+2, 15
+14, 16
+18, 19
+Starting with Evolutive Algorithm: 
+19,2
+
+Size 2000 ; Density 0.4 ; Iteration 10 :
+Creating initial poblation: 
+2, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 11 :
+Creating initial poblation: 
+2, 15
+16, 16
+Starting with Evolutive Algorithm: 
+188, 17
+17,188
+
+Size 2000 ; Density 0.4 ; Iteration 12 :
+Creating initial poblation: 
+2, 16
+Starting with Evolutive Algorithm: 
+1478, 17
+17,1478
+
+Size 2000 ; Density 0.4 ; Iteration 13 :
+Creating initial poblation: 
+2, 14
+4, 15
+6, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 14 :
+Creating initial poblation: 
+2, 14
+4, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 15 :
+Creating initial poblation: 
+2, 14
+6, 15
+10, 16
+Starting with Evolutive Algorithm: 
+937, 17
+17,937
+
+Size 2000 ; Density 0.4 ; Iteration 16 :
+Creating initial poblation: 
+2, 14
+4, 15
+20, 16
+24, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 17 :
+Creating initial poblation: 
+2, 14
+4, 16
+34, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 18 :
+Creating initial poblation: 
+2, 13
+4, 15
+6, 16
+Starting with Evolutive Algorithm: 
+2746, 17
+17,2746
+
+Size 2000 ; Density 0.4 ; Iteration 19 :
+Creating initial poblation: 
+2, 15
+24, 16
+Starting with Evolutive Algorithm: 
+10202, 17
+17,10202
+
+Size 2000 ; Density 0.4 ; Iteration 20 :
+Creating initial poblation: 
+2, 15
+6, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 21 :
+Creating initial poblation: 
+2, 14
+8, 15
+18, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 22 :
+Creating initial poblation: 
+2, 15
+12, 16
+Starting with Evolutive Algorithm: 
+2138, 17
+8275, 18
+18,8275
+
+Size 2000 ; Density 0.4 ; Iteration 23 :
+Creating initial poblation: 
+2, 13
+4, 14
+8, 15
+22, 16
+30, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 24 :
+Creating initial poblation: 
+2, 13
+4, 14
+14, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 25 :
+Creating initial poblation: 
+2, 15
+6, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 26 :
+Creating initial poblation: 
+2, 16
+14, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 27 :
+Creating initial poblation: 
+2, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 28 :
+Creating initial poblation: 
+2, 15
+38, 17
+Starting with Evolutive Algorithm: 
+17,2
+
+Size 2000 ; Density 0.4 ; Iteration 29 :
+Creating initial poblation: 
+2, 14
+12, 15
+28, 16
+Starting with Evolutive Algorithm: 
+16,2
+
+Size 2000 ; Density 0.4 ; Iteration 30 :
+Creating initial poblation: 
+2, 15
+8, 16
+Starting with Evolutive Algorithm: 
+8222, 18
+18,8222
+
+Size 2000 ; Density 0.5 ; Iteration 1 :
+Creating initial poblation: 
+2, 11
+6, 12
+8, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 2 :
+Creating initial poblation: 
+2, 10
+4, 12
+Starting with Evolutive Algorithm: 
+1958, 13
+13,1958
+
+Size 2000 ; Density 0.5 ; Iteration 3 :
+Creating initial poblation: 
+2, 12
+13, 13
+Starting with Evolutive Algorithm: 
+1641, 14
+14,1641
+
+Size 2000 ; Density 0.5 ; Iteration 4 :
+Creating initial poblation: 
+1, 10
+5, 14
+Starting with Evolutive Algorithm: 
+14,1
+
+Size 2000 ; Density 0.5 ; Iteration 5 :
+Creating initial poblation: 
+2, 11
+5, 14
+Starting with Evolutive Algorithm: 
+14,2
+
+Size 2000 ; Density 0.5 ; Iteration 6 :
+Creating initial poblation: 
+2, 12
+9, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 7 :
+Creating initial poblation: 
+2, 12
+8, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 8 :
+Creating initial poblation: 
+2, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 9 :
+Creating initial poblation: 
+2, 12
+33, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 10 :
+Creating initial poblation: 
+2, 12
+Starting with Evolutive Algorithm: 
+786, 14
+14,786
+
+Size 2000 ; Density 0.5 ; Iteration 11 :
+Creating initial poblation: 
+2, 11
+5, 12
+18, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 12 :
+Creating initial poblation: 
+2, 11
+10, 12
+Starting with Evolutive Algorithm: 
+2635, 13
+4664, 14
+14,4664
+
+Size 2000 ; Density 0.5 ; Iteration 13 :
+Creating initial poblation: 
+2, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 14 :
+Creating initial poblation: 
+2, 11
+5, 12
+Starting with Evolutive Algorithm: 
+1511, 13
+13,1511
+
+Size 2000 ; Density 0.5 ; Iteration 15 :
+Creating initial poblation: 
+1, 10
+3, 11
+6, 12
+Starting with Evolutive Algorithm: 
+3848, 13
+13,3848
+
+Size 2000 ; Density 0.5 ; Iteration 16 :
+Creating initial poblation: 
+2, 13
+Starting with Evolutive Algorithm: 
+5351, 14
+14,5351
+
+Size 2000 ; Density 0.5 ; Iteration 17 :
+Creating initial poblation: 
+2, 11
+13, 12
+Starting with Evolutive Algorithm: 
+2196, 13
+13,2196
+
+Size 2000 ; Density 0.5 ; Iteration 18 :
+Creating initial poblation: 
+2, 11
+4, 12
+10, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 19 :
+Creating initial poblation: 
+2, 11
+4, 12
+12, 13
+Starting with Evolutive Algorithm: 
+8372, 14
+14,8372
+
+Size 2000 ; Density 0.5 ; Iteration 20 :
+Creating initial poblation: 
+2, 11
+5, 12
+Starting with Evolutive Algorithm: 
+976, 13
+13,976
+
+Size 2000 ; Density 0.5 ; Iteration 21 :
+Creating initial poblation: 
+2, 11
+8, 12
+Starting with Evolutive Algorithm: 
+647, 13
+13,647
+
+Size 2000 ; Density 0.5 ; Iteration 22 :
+Creating initial poblation: 
+1, 10
+2, 11
+9, 12
+Starting with Evolutive Algorithm: 
+4316, 13
+13,4316
+
+Size 2000 ; Density 0.5 ; Iteration 23 :
+Creating initial poblation: 
+2, 12
+Starting with Evolutive Algorithm: 
+598, 13
+13,598
+
+Size 2000 ; Density 0.5 ; Iteration 24 :
+Creating initial poblation: 
+2, 12
+13, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 25 :
+Creating initial poblation: 
+1, 10
+3, 11
+7, 13
+Starting with Evolutive Algorithm: 
+13,1
+
+Size 2000 ; Density 0.5 ; Iteration 26 :
+Creating initial poblation: 
+2, 11
+6, 12
+Starting with Evolutive Algorithm: 
+1436, 13
+13,1436
+
+Size 2000 ; Density 0.5 ; Iteration 27 :
+Creating initial poblation: 
+2, 11
+4, 12
+Starting with Evolutive Algorithm: 
+2210, 13
+5604, 14
+14,5604
+
+Size 2000 ; Density 0.5 ; Iteration 28 :
+Creating initial poblation: 
+2, 12
+17, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.5 ; Iteration 29 :
+Creating initial poblation: 
+2, 12
+4, 13
+Starting with Evolutive Algorithm: 
+1617, 14
+14,1617
+
+Size 2000 ; Density 0.5 ; Iteration 30 :
+Creating initial poblation: 
+2, 11
+14, 12
+19, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 2000 ; Density 0.6 ; Iteration 1 :
+Creating initial poblation: 
+1, 9
+4, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 2 :
+Creating initial poblation: 
+1, 9
+4, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 3 :
+Creating initial poblation: 
+1, 8
+3, 9
+4, 10
+Starting with Evolutive Algorithm: 
+6175, 11
+11,6175
+
+Size 2000 ; Density 0.6 ; Iteration 4 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+1020, 11
+11,1020
+
+Size 2000 ; Density 0.6 ; Iteration 5 :
+Creating initial poblation: 
+1, 9
+6, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 6 :
+Creating initial poblation: 
+1, 10
+6, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 7 :
+Creating initial poblation: 
+1, 9
+Starting with Evolutive Algorithm: 
+828, 10
+5084, 11
+11,5084
+
+Size 2000 ; Density 0.6 ; Iteration 8 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+9604, 11
+11,9604
+
+Size 2000 ; Density 0.6 ; Iteration 9 :
+Creating initial poblation: 
+1, 7
+2, 8
+4, 9
+Starting with Evolutive Algorithm: 
+333, 10
+9492, 11
+11,9492
+
+Size 2000 ; Density 0.6 ; Iteration 10 :
+Creating initial poblation: 
+1, 8
+3, 9
+8, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 11 :
+Creating initial poblation: 
+1, 8
+2, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 12 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+2142, 11
+11,2142
+
+Size 2000 ; Density 0.6 ; Iteration 13 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+5522, 11
+11,5522
+
+Size 2000 ; Density 0.6 ; Iteration 14 :
+Creating initial poblation: 
+1, 9
+2, 10
+Starting with Evolutive Algorithm: 
+7278, 11
+11,7278
+
+Size 2000 ; Density 0.6 ; Iteration 15 :
+Creating initial poblation: 
+1, 9
+4, 10
+Starting with Evolutive Algorithm: 
+177, 11
+11,177
+
+Size 2000 ; Density 0.6 ; Iteration 16 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+4275, 11
+11,4275
+
+Size 2000 ; Density 0.6 ; Iteration 17 :
+Creating initial poblation: 
+1, 9
+13, 10
+Starting with Evolutive Algorithm: 
+1655, 11
+11,1655
+
+Size 2000 ; Density 0.6 ; Iteration 18 :
+Creating initial poblation: 
+1, 9
+11, 10
+Starting with Evolutive Algorithm: 
+8904, 11
+11,8904
+
+Size 2000 ; Density 0.6 ; Iteration 19 :
+Creating initial poblation: 
+1, 8
+2, 9
+5, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 20 :
+Creating initial poblation: 
+1, 9
+9, 10
+12, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 21 :
+Creating initial poblation: 
+1, 9
+2, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 22 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 23 :
+Creating initial poblation: 
+1, 9
+5, 11
+Starting with Evolutive Algorithm: 
+11,1
+
+Size 2000 ; Density 0.6 ; Iteration 24 :
+Creating initial poblation: 
+1, 8
+3, 9
+15, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 25 :
+Creating initial poblation: 
+1, 9
+6, 10
+Starting with Evolutive Algorithm: 
+6014, 11
+11,6014
+
+Size 2000 ; Density 0.6 ; Iteration 26 :
+Creating initial poblation: 
+1, 9
+11, 10
+Starting with Evolutive Algorithm: 
+9603, 11
+11,9603
+
+Size 2000 ; Density 0.6 ; Iteration 27 :
+Creating initial poblation: 
+1, 8
+2, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.6 ; Iteration 28 :
+Creating initial poblation: 
+1, 10
+Starting with Evolutive Algorithm: 
+6779, 11
+11,6779
+
+Size 2000 ; Density 0.6 ; Iteration 29 :
+Creating initial poblation: 
+1, 9
+2, 10
+Starting with Evolutive Algorithm: 
+8909, 11
+11,8909
+
+Size 2000 ; Density 0.6 ; Iteration 30 :
+Creating initial poblation: 
+1, 9
+8, 10
+Starting with Evolutive Algorithm: 
+10,1
+
+Size 2000 ; Density 0.7 ; Iteration 1 :
+Creating initial poblation: 
+1, 7
+14, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 2 :
+Creating initial poblation: 
+1, 8
+Starting with Evolutive Algorithm: 
+9994, 9
+9,9994
+
+Size 2000 ; Density 0.7 ; Iteration 3 :
+Creating initial poblation: 
+1, 6
+2, 7
+19, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 4 :
+Creating initial poblation: 
+1, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 5 :
+Creating initial poblation: 
+1, 7
+6, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 6 :
+Creating initial poblation: 
+1, 7
+6, 8
+Starting with Evolutive Algorithm: 
+1091, 9
+9,1091
+
+Size 2000 ; Density 0.7 ; Iteration 7 :
+Creating initial poblation: 
+1, 7
+4, 8
+Starting with Evolutive Algorithm: 
+9325, 9
+9,9325
+
+Size 2000 ; Density 0.7 ; Iteration 8 :
+Creating initial poblation: 
+1, 7
+2, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 9 :
+Creating initial poblation: 
+1, 7
+6, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 10 :
+Creating initial poblation: 
+1, 7
+3, 8
+16, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 11 :
+Creating initial poblation: 
+1, 8
+Starting with Evolutive Algorithm: 
+9113, 9
+9,9113
+
+Size 2000 ; Density 0.7 ; Iteration 12 :
+Creating initial poblation: 
+1, 7
+7, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 13 :
+Creating initial poblation: 
+1, 7
+2, 8
+Starting with Evolutive Algorithm: 
+6142, 9
+9,6142
+
+Size 2000 ; Density 0.7 ; Iteration 14 :
+Creating initial poblation: 
+1, 7
+4, 8
+Starting with Evolutive Algorithm: 
+4603, 9
+9,4603
+
+Size 2000 ; Density 0.7 ; Iteration 15 :
+Creating initial poblation: 
+1, 6
+4, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 16 :
+Creating initial poblation: 
+1, 7
+7, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 17 :
+Creating initial poblation: 
+1, 7
+2, 8
+9, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 18 :
+Creating initial poblation: 
+1, 8
+3, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 19 :
+Creating initial poblation: 
+1, 7
+8, 8
+20, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 20 :
+Creating initial poblation: 
+1, 7
+2, 8
+14, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 21 :
+Creating initial poblation: 
+1, 7
+5, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 22 :
+Creating initial poblation: 
+1, 7
+4, 8
+Starting with Evolutive Algorithm: 
+2939, 9
+9,2939
+
+Size 2000 ; Density 0.7 ; Iteration 23 :
+Creating initial poblation: 
+1, 7
+4, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 24 :
+Creating initial poblation: 
+1, 7
+20, 8
+Starting with Evolutive Algorithm: 
+8619, 9
+9,8619
+
+Size 2000 ; Density 0.7 ; Iteration 25 :
+Creating initial poblation: 
+1, 6
+2, 8
+Starting with Evolutive Algorithm: 
+9358, 9
+9,9358
+
+Size 2000 ; Density 0.7 ; Iteration 26 :
+Creating initial poblation: 
+1, 7
+3, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 27 :
+Creating initial poblation: 
+1, 7
+2, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 2000 ; Density 0.7 ; Iteration 28 :
+Creating initial poblation: 
+1, 7
+7, 8
+18, 9
+Starting with Evolutive Algorithm: 
+9,1
+
+Size 2000 ; Density 0.7 ; Iteration 29 :
+Creating initial poblation: 
+1, 7
+11, 8
+Starting with Evolutive Algorithm: 
+7675, 9
+9,7675
+
+Size 2000 ; Density 0.7 ; Iteration 30 :
+Creating initial poblation: 
+1, 8
+Starting with Evolutive Algorithm: 
+943, 9
+9,943
+
+Size 2000 ; Density 0.8 ; Iteration 1 :
+Creating initial poblation: 
+1, 5
+5, 6
+Starting with Evolutive Algorithm: 
+1055, 7
+7,1055
+
+Size 2000 ; Density 0.8 ; Iteration 2 :
+Creating initial poblation: 
+1, 5
+3, 6
+10, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 3 :
+Creating initial poblation: 
+1, 5
+4, 6
+Starting with Evolutive Algorithm: 
+5176, 7
+7,5176
+
+Size 2000 ; Density 0.8 ; Iteration 4 :
+Creating initial poblation: 
+1, 6
+6, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 5 :
+Creating initial poblation: 
+1, 6
+14, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 6 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+121, 7
+7,121
+
+Size 2000 ; Density 0.8 ; Iteration 7 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+10443, 7
+7,10443
+
+Size 2000 ; Density 0.8 ; Iteration 8 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+2168, 7
+7,2168
+
+Size 2000 ; Density 0.8 ; Iteration 9 :
+Creating initial poblation: 
+1, 5
+2, 6
+9, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 10 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+7631, 7
+7,7631
+
+Size 2000 ; Density 0.8 ; Iteration 11 :
+Creating initial poblation: 
+1, 5
+3, 6
+Starting with Evolutive Algorithm: 
+6987, 7
+7,6987
+
+Size 2000 ; Density 0.8 ; Iteration 12 :
+Creating initial poblation: 
+1, 5
+5, 6
+Starting with Evolutive Algorithm: 
+550, 7
+7,550
+
+Size 2000 ; Density 0.8 ; Iteration 13 :
+Creating initial poblation: 
+1, 5
+3, 6
+8, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 14 :
+Creating initial poblation: 
+1, 6
+16, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 15 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+705, 7
+7,705
+
+Size 2000 ; Density 0.8 ; Iteration 16 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+7775, 7
+7,7775
+
+Size 2000 ; Density 0.8 ; Iteration 17 :
+Creating initial poblation: 
+1, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 18 :
+Creating initial poblation: 
+1, 6
+8, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 19 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 2000 ; Density 0.8 ; Iteration 20 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+198, 7
+7,198
+
+Size 2000 ; Density 0.8 ; Iteration 21 :
+Creating initial poblation: 
+1, 6
+2, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 22 :
+Creating initial poblation: 
+1, 5
+2, 6
+4, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 23 :
+Creating initial poblation: 
+1, 6
+10, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 24 :
+Creating initial poblation: 
+1, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 25 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+8114, 7
+7,8114
+
+Size 2000 ; Density 0.8 ; Iteration 26 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 2000 ; Density 0.8 ; Iteration 27 :
+Creating initial poblation: 
+1, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 28 :
+Creating initial poblation: 
+1, 6
+19, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 29 :
+Creating initial poblation: 
+1, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 2000 ; Density 0.8 ; Iteration 30 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+2830, 7
+7,2830
+
+Size 2000 ; Density 0.9 ; Iteration 1 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 2 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 3 :
+Creating initial poblation: 
+1, 4
+Starting with Evolutive Algorithm: 
+2622, 5
+5,2622
+
+Size 2000 ; Density 0.9 ; Iteration 4 :
+Creating initial poblation: 
+1, 3
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 5 :
+Creating initial poblation: 
+1, 4
+12, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 6 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 7 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+1510, 6
+6,1510
+
+Size 2000 ; Density 0.9 ; Iteration 8 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 9 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 10 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 11 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 12 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 13 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 14 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 15 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 16 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+7858, 6
+6,7858
+
+Size 2000 ; Density 0.9 ; Iteration 17 :
+Creating initial poblation: 
+1, 4
+10, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 18 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 19 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 2000 ; Density 0.9 ; Iteration 20 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 21 :
+Creating initial poblation: 
+1, 4
+3, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 2000 ; Density 0.9 ; Iteration 22 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 23 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 24 :
+Creating initial poblation: 
+1, 4
+10, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 25 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 26 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 27 :
+Creating initial poblation: 
+1, 4
+7, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 28 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 29 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 2000 ; Density 0.9 ; Iteration 30 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.1 ; Iteration 1 :
+Creating initial poblation: 
+14, 57
+28, 60
+56, 61
+Starting with Evolutive Algorithm: 
+1864, 62
+2053, 63
+7501, 64
+64,7501
+
+Size 3000 ; Density 0.1 ; Iteration 2 :
+Creating initial poblation: 
+15, 62
+170, 63
+Starting with Evolutive Algorithm: 
+2637, 64
+64,2637
+
+Size 3000 ; Density 0.1 ; Iteration 3 :
+Creating initial poblation: 
+14, 61
+Starting with Evolutive Algorithm: 
+1027, 62
+1242, 63
+2789, 64
+64,2789
+
+Size 3000 ; Density 0.1 ; Iteration 4 :
+Creating initial poblation: 
+14, 60
+70, 62
+252, 63
+Starting with Evolutive Algorithm: 
+5826, 64
+7682, 65
+65,7682
+
+Size 3000 ; Density 0.1 ; Iteration 5 :
+Creating initial poblation: 
+14, 58
+84, 60
+98, 61
+126, 62
+Starting with Evolutive Algorithm: 
+1078, 64
+5387, 65
+65,5387
+
+Size 3000 ; Density 0.1 ; Iteration 6 :
+Creating initial poblation: 
+14, 61
+114, 63
+Starting with Evolutive Algorithm: 
+7221, 66
+66,7221
+
+Size 3000 ; Density 0.1 ; Iteration 7 :
+Creating initial poblation: 
+14, 56
+28, 60
+42, 63
+154, 65
+Starting with Evolutive Algorithm: 
+65,14
+
+Size 3000 ; Density 0.1 ; Iteration 8 :
+Creating initial poblation: 
+15, 62
+155, 63
+Starting with Evolutive Algorithm: 
+63,15
+
+Size 3000 ; Density 0.1 ; Iteration 9 :
+Creating initial poblation: 
+14, 61
+112, 62
+Starting with Evolutive Algorithm: 
+2264, 63
+3693, 67
+67,3693
+
+Size 3000 ; Density 0.1 ; Iteration 10 :
+Creating initial poblation: 
+14, 59
+56, 62
+169, 63
+Starting with Evolutive Algorithm: 
+3945, 64
+64,3945
+
+Size 3000 ; Density 0.1 ; Iteration 11 :
+Creating initial poblation: 
+14, 58
+70, 59
+126, 60
+140, 62
+182, 63
+Starting with Evolutive Algorithm: 
+3031, 65
+65,3031
+
+Size 3000 ; Density 0.1 ; Iteration 12 :
+Creating initial poblation: 
+14, 58
+28, 60
+56, 62
+252, 63
+Starting with Evolutive Algorithm: 
+63,14
+
+Size 3000 ; Density 0.1 ; Iteration 13 :
+Creating initial poblation: 
+15, 63
+Starting with Evolutive Algorithm: 
+63,15
+
+Size 3000 ; Density 0.1 ; Iteration 14 :
+Creating initial poblation: 
+14, 59
+28, 61
+99, 62
+142, 65
+Starting with Evolutive Algorithm: 
+65,14
+
+Size 3000 ; Density 0.1 ; Iteration 15 :
+Creating initial poblation: 
+14, 63
+126, 64
+Starting with Evolutive Algorithm: 
+2668, 65
+65,2668
+
+Size 3000 ; Density 0.1 ; Iteration 16 :
+Creating initial poblation: 
+15, 60
+72, 61
+87, 63
+Starting with Evolutive Algorithm: 
+2857, 65
+65,2857
+
+Size 3000 ; Density 0.1 ; Iteration 17 :
+Creating initial poblation: 
+14, 60
+42, 63
+238, 64
+Starting with Evolutive Algorithm: 
+64,14
+
+Size 3000 ; Density 0.1 ; Iteration 18 :
+Creating initial poblation: 
+14, 61
+210, 63
+Starting with Evolutive Algorithm: 
+63,14
+
+Size 3000 ; Density 0.1 ; Iteration 19 :
+Creating initial poblation: 
+15, 62
+Starting with Evolutive Algorithm: 
+2385, 63
+63,2385
+
+Size 3000 ; Density 0.1 ; Iteration 20 :
+Creating initial poblation: 
+14, 59
+28, 60
+98, 61
+196, 62
+Starting with Evolutive Algorithm: 
+5093, 63
+6199, 64
+64,6199
+
+Size 3000 ; Density 0.1 ; Iteration 21 :
+Creating initial poblation: 
+14, 57
+28, 58
+42, 60
+56, 61
+168, 62
+Starting with Evolutive Algorithm: 
+5109, 63
+10065, 64
+64,10065
+
+Size 3000 ; Density 0.1 ; Iteration 22 :
+Creating initial poblation: 
+15, 62
+240, 63
+Starting with Evolutive Algorithm: 
+6231, 64
+9390, 65
+65,9390
+
+Size 3000 ; Density 0.1 ; Iteration 23 :
+Creating initial poblation: 
+14, 59
+28, 60
+70, 62
+Starting with Evolutive Algorithm: 
+1277, 63
+2918, 64
+6490, 65
+65,6490
+
+Size 3000 ; Density 0.1 ; Iteration 24 :
+Creating initial poblation: 
+14, 56
+28, 65
+Starting with Evolutive Algorithm: 
+65,14
+
+Size 3000 ; Density 0.1 ; Iteration 25 :
+Creating initial poblation: 
+14, 60
+42, 62
+126, 63
+Starting with Evolutive Algorithm: 
+4869, 65
+65,4869
+
+Size 3000 ; Density 0.1 ; Iteration 26 :
+Creating initial poblation: 
+15, 62
+30, 64
+Starting with Evolutive Algorithm: 
+4951, 65
+65,4951
+
+Size 3000 ; Density 0.1 ; Iteration 27 :
+Creating initial poblation: 
+14, 59
+28, 60
+42, 61
+84, 62
+140, 63
+Starting with Evolutive Algorithm: 
+6549, 64
+7815, 65
+65,7815
+
+Size 3000 ; Density 0.1 ; Iteration 28 :
+Creating initial poblation: 
+14, 61
+98, 63
+Starting with Evolutive Algorithm: 
+6176, 64
+64,6176
+
+Size 3000 ; Density 0.1 ; Iteration 29 :
+Creating initial poblation: 
+15, 63
+59, 65
+271, 66
+Starting with Evolutive Algorithm: 
+66,15
+
+Size 3000 ; Density 0.1 ; Iteration 30 :
+Creating initial poblation: 
+14, 58
+28, 61
+154, 63
+Starting with Evolutive Algorithm: 
+63,14
+
+Size 3000 ; Density 0.2 ; Iteration 1 :
+Creating initial poblation: 
+7, 33
+35, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 2 :
+Creating initial poblation: 
+7, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 3 :
+Creating initial poblation: 
+7, 33
+Starting with Evolutive Algorithm: 
+4932, 34
+34,4932
+
+Size 3000 ; Density 0.2 ; Iteration 4 :
+Creating initial poblation: 
+7, 32
+14, 33
+Starting with Evolutive Algorithm: 
+3087, 34
+34,3087
+
+Size 3000 ; Density 0.2 ; Iteration 5 :
+Creating initial poblation: 
+7, 32
+21, 34
+70, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 6 :
+Creating initial poblation: 
+7, 30
+21, 33
+Starting with Evolutive Algorithm: 
+4699, 34
+10059, 36
+36,10059
+
+Size 3000 ; Density 0.2 ; Iteration 7 :
+Creating initial poblation: 
+7, 32
+Starting with Evolutive Algorithm: 
+1438, 33
+6062, 34
+34,6062
+
+Size 3000 ; Density 0.2 ; Iteration 8 :
+Creating initial poblation: 
+7, 31
+42, 32
+140, 34
+Starting with Evolutive Algorithm: 
+9826, 35
+35,9826
+
+Size 3000 ; Density 0.2 ; Iteration 9 :
+Creating initial poblation: 
+7, 31
+42, 34
+Starting with Evolutive Algorithm: 
+4127, 35
+35,4127
+
+Size 3000 ; Density 0.2 ; Iteration 10 :
+Creating initial poblation: 
+7, 30
+21, 31
+28, 32
+49, 33
+Starting with Evolutive Algorithm: 
+3075, 34
+34,3075
+
+Size 3000 ; Density 0.2 ; Iteration 11 :
+Creating initial poblation: 
+7, 33
+112, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 12 :
+Creating initial poblation: 
+7, 31
+35, 33
+77, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 13 :
+Creating initial poblation: 
+7, 31
+21, 32
+35, 33
+49, 34
+Starting with Evolutive Algorithm: 
+6556, 35
+35,6556
+
+Size 3000 ; Density 0.2 ; Iteration 14 :
+Creating initial poblation: 
+7, 32
+28, 33
+49, 34
+56, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 15 :
+Creating initial poblation: 
+7, 30
+14, 32
+28, 33
+77, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 16 :
+Creating initial poblation: 
+7, 33
+Starting with Evolutive Algorithm: 
+569, 34
+34,569
+
+Size 3000 ; Density 0.2 ; Iteration 17 :
+Creating initial poblation: 
+7, 30
+21, 31
+28, 32
+49, 33
+133, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 18 :
+Creating initial poblation: 
+7, 30
+14, 31
+42, 32
+56, 33
+Starting with Evolutive Algorithm: 
+1117, 34
+6247, 35
+35,6247
+
+Size 3000 ; Density 0.2 ; Iteration 19 :
+Creating initial poblation: 
+7, 33
+91, 34
+Starting with Evolutive Algorithm: 
+1121, 35
+35,1121
+
+Size 3000 ; Density 0.2 ; Iteration 20 :
+Creating initial poblation: 
+7, 32
+42, 33
+Starting with Evolutive Algorithm: 
+4346, 34
+34,4346
+
+Size 3000 ; Density 0.2 ; Iteration 21 :
+Creating initial poblation: 
+7, 29
+21, 31
+35, 32
+42, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 22 :
+Creating initial poblation: 
+7, 33
+105, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 23 :
+Creating initial poblation: 
+7, 32
+14, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.2 ; Iteration 24 :
+Creating initial poblation: 
+7, 32
+21, 33
+112, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 25 :
+Creating initial poblation: 
+19, 31
+57, 33
+Starting with Evolutive Algorithm: 
+1645, 34
+34,1645
+
+Size 3000 ; Density 0.2 ; Iteration 26 :
+Creating initial poblation: 
+7, 28
+14, 29
+21, 32
+35, 33
+Starting with Evolutive Algorithm: 
+3163, 34
+34,3163
+
+Size 3000 ; Density 0.2 ; Iteration 27 :
+Creating initial poblation: 
+7, 30
+14, 34
+Starting with Evolutive Algorithm: 
+4095, 37
+37,4095
+
+Size 3000 ; Density 0.2 ; Iteration 28 :
+Creating initial poblation: 
+7, 29
+14, 32
+21, 33
+Starting with Evolutive Algorithm: 
+972, 34
+3024, 35
+35,3024
+
+Size 3000 ; Density 0.2 ; Iteration 29 :
+Creating initial poblation: 
+7, 35
+Starting with Evolutive Algorithm: 
+35,7
+
+Size 3000 ; Density 0.2 ; Iteration 30 :
+Creating initial poblation: 
+7, 28
+14, 31
+21, 32
+49, 34
+Starting with Evolutive Algorithm: 
+34,7
+
+Size 3000 ; Density 0.3 ; Iteration 1 :
+Creating initial poblation: 
+4, 20
+13, 22
+Starting with Evolutive Algorithm: 
+504, 23
+1209, 24
+24,1209
+
+Size 3000 ; Density 0.3 ; Iteration 2 :
+Creating initial poblation: 
+5, 21
+19, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 3 :
+Creating initial poblation: 
+4, 19
+9, 21
+43, 23
+Starting with Evolutive Algorithm: 
+23,4
+
+Size 3000 ; Density 0.3 ; Iteration 4 :
+Creating initial poblation: 
+4, 20
+9, 23
+Starting with Evolutive Algorithm: 
+23,4
+
+Size 3000 ; Density 0.3 ; Iteration 5 :
+Creating initial poblation: 
+4, 19
+9, 22
+26, 23
+Starting with Evolutive Algorithm: 
+2183, 24
+24,2183
+
+Size 3000 ; Density 0.3 ; Iteration 6 :
+Creating initial poblation: 
+5, 21
+10, 22
+41, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 7 :
+Creating initial poblation: 
+5, 21
+20, 22
+69, 23
+Starting with Evolutive Algorithm: 
+9566, 24
+24,9566
+
+Size 3000 ; Density 0.3 ; Iteration 8 :
+Creating initial poblation: 
+5, 21
+28, 22
+51, 23
+88, 24
+Starting with Evolutive Algorithm: 
+24,5
+
+Size 3000 ; Density 0.3 ; Iteration 9 :
+Creating initial poblation: 
+5, 20
+10, 21
+19, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 10 :
+Creating initial poblation: 
+5, 20
+10, 22
+Starting with Evolutive Algorithm: 
+536, 23
+3386, 24
+24,3386
+
+Size 3000 ; Density 0.3 ; Iteration 11 :
+Creating initial poblation: 
+5, 21
+15, 22
+20, 23
+Starting with Evolutive Algorithm: 
+6452, 24
+24,6452
+
+Size 3000 ; Density 0.3 ; Iteration 12 :
+Creating initial poblation: 
+4, 20
+9, 21
+71, 22
+Starting with Evolutive Algorithm: 
+269, 23
+23,269
+
+Size 3000 ; Density 0.3 ; Iteration 13 :
+Creating initial poblation: 
+5, 21
+41, 22
+61, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 14 :
+Creating initial poblation: 
+4, 20
+9, 21
+25, 22
+Starting with Evolutive Algorithm: 
+7133, 24
+24,7133
+
+Size 3000 ; Density 0.3 ; Iteration 15 :
+Creating initial poblation: 
+5, 21
+19, 22
+29, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 16 :
+Creating initial poblation: 
+5, 21
+39, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 17 :
+Creating initial poblation: 
+4, 19
+13, 22
+Starting with Evolutive Algorithm: 
+5254, 23
+23,5254
+
+Size 3000 ; Density 0.3 ; Iteration 18 :
+Creating initial poblation: 
+5, 23
+47, 24
+Starting with Evolutive Algorithm: 
+24,5
+
+Size 3000 ; Density 0.3 ; Iteration 19 :
+Creating initial poblation: 
+4, 20
+9, 23
+Starting with Evolutive Algorithm: 
+23,4
+
+Size 3000 ; Density 0.3 ; Iteration 20 :
+Creating initial poblation: 
+5, 22
+50, 23
+Starting with Evolutive Algorithm: 
+8091, 24
+24,8091
+
+Size 3000 ; Density 0.3 ; Iteration 21 :
+Creating initial poblation: 
+5, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 22 :
+Creating initial poblation: 
+4, 20
+13, 22
+77, 23
+Starting with Evolutive Algorithm: 
+23,4
+
+Size 3000 ; Density 0.3 ; Iteration 23 :
+Creating initial poblation: 
+5, 22
+54, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 24 :
+Creating initial poblation: 
+5, 19
+10, 21
+25, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 25 :
+Creating initial poblation: 
+4, 20
+9, 22
+22, 23
+87, 24
+Starting with Evolutive Algorithm: 
+24,4
+
+Size 3000 ; Density 0.3 ; Iteration 26 :
+Creating initial poblation: 
+5, 21
+10, 22
+Starting with Evolutive Algorithm: 
+3535, 23
+5850, 24
+24,5850
+
+Size 3000 ; Density 0.3 ; Iteration 27 :
+Creating initial poblation: 
+5, 22
+48, 23
+Starting with Evolutive Algorithm: 
+23,5
+
+Size 3000 ; Density 0.3 ; Iteration 28 :
+Creating initial poblation: 
+5, 22
+Starting with Evolutive Algorithm: 
+2567, 23
+23,2567
+
+Size 3000 ; Density 0.3 ; Iteration 29 :
+Creating initial poblation: 
+4, 20
+9, 21
+18, 22
+49, 23
+Starting with Evolutive Algorithm: 
+23,4
+
+Size 3000 ; Density 0.3 ; Iteration 30 :
+Creating initial poblation: 
+4, 19
+8, 20
+13, 21
+26, 23
+Starting with Evolutive Algorithm: 
+5834, 25
+25,5834
+
+Size 3000 ; Density 0.4 ; Iteration 1 :
+Creating initial poblation: 
+3, 16
+Starting with Evolutive Algorithm: 
+1269, 17
+17,1269
+
+Size 3000 ; Density 0.4 ; Iteration 2 :
+Creating initial poblation: 
+3, 15
+9, 17
+Starting with Evolutive Algorithm: 
+659, 19
+19,659
+
+Size 3000 ; Density 0.4 ; Iteration 3 :
+Creating initial poblation: 
+4, 16
+35, 17
+Starting with Evolutive Algorithm: 
+17,4
+
+Size 3000 ; Density 0.4 ; Iteration 4 :
+Creating initial poblation: 
+3, 15
+9, 16
+Starting with Evolutive Algorithm: 
+712, 17
+17,712
+
+Size 3000 ; Density 0.4 ; Iteration 5 :
+Creating initial poblation: 
+3, 15
+6, 16
+57, 18
+Starting with Evolutive Algorithm: 
+18,3
+
+Size 3000 ; Density 0.4 ; Iteration 6 :
+Creating initial poblation: 
+3, 15
+9, 16
+31, 18
+Starting with Evolutive Algorithm: 
+18,3
+
+Size 3000 ; Density 0.4 ; Iteration 7 :
+Creating initial poblation: 
+3, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 8 :
+Creating initial poblation: 
+3, 15
+6, 16
+22, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 9 :
+Creating initial poblation: 
+3, 14
+6, 16
+12, 17
+Starting with Evolutive Algorithm: 
+9307, 18
+18,9307
+
+Size 3000 ; Density 0.4 ; Iteration 10 :
+Creating initial poblation: 
+3, 14
+6, 15
+9, 16
+18, 17
+Starting with Evolutive Algorithm: 
+3967, 18
+18,3967
+
+Size 3000 ; Density 0.4 ; Iteration 11 :
+Creating initial poblation: 
+3, 14
+9, 15
+12, 16
+18, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 12 :
+Creating initial poblation: 
+3, 16
+16, 17
+Starting with Evolutive Algorithm: 
+9920, 18
+18,9920
+
+Size 3000 ; Density 0.4 ; Iteration 13 :
+Creating initial poblation: 
+3, 16
+7, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 14 :
+Creating initial poblation: 
+3, 15
+6, 16
+56, 18
+Starting with Evolutive Algorithm: 
+18,3
+
+Size 3000 ; Density 0.4 ; Iteration 15 :
+Creating initial poblation: 
+3, 14
+6, 16
+45, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 16 :
+Creating initial poblation: 
+3, 15
+9, 16
+18, 17
+Starting with Evolutive Algorithm: 
+5207, 18
+18,5207
+
+Size 3000 ; Density 0.4 ; Iteration 17 :
+Creating initial poblation: 
+4, 15
+7, 16
+40, 17
+50, 18
+Starting with Evolutive Algorithm: 
+18,4
+
+Size 3000 ; Density 0.4 ; Iteration 18 :
+Creating initial poblation: 
+3, 14
+6, 15
+9, 16
+Starting with Evolutive Algorithm: 
+1268, 17
+17,1268
+
+Size 3000 ; Density 0.4 ; Iteration 19 :
+Creating initial poblation: 
+3, 15
+6, 17
+Starting with Evolutive Algorithm: 
+4521, 18
+18,4521
+
+Size 3000 ; Density 0.4 ; Iteration 20 :
+Creating initial poblation: 
+3, 17
+Starting with Evolutive Algorithm: 
+9720, 18
+18,9720
+
+Size 3000 ; Density 0.4 ; Iteration 21 :
+Creating initial poblation: 
+3, 16
+6, 17
+13, 19
+Starting with Evolutive Algorithm: 
+19,3
+
+Size 3000 ; Density 0.4 ; Iteration 22 :
+Creating initial poblation: 
+3, 15
+6, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 23 :
+Creating initial poblation: 
+3, 16
+9, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 24 :
+Creating initial poblation: 
+4, 15
+37, 16
+Starting with Evolutive Algorithm: 
+2986, 18
+18,2986
+
+Size 3000 ; Density 0.4 ; Iteration 25 :
+Creating initial poblation: 
+3, 15
+6, 16
+27, 17
+Starting with Evolutive Algorithm: 
+1389, 18
+18,1389
+
+Size 3000 ; Density 0.4 ; Iteration 26 :
+Creating initial poblation: 
+3, 17
+Starting with Evolutive Algorithm: 
+1786, 18
+18,1786
+
+Size 3000 ; Density 0.4 ; Iteration 27 :
+Creating initial poblation: 
+3, 16
+9, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.4 ; Iteration 28 :
+Creating initial poblation: 
+3, 15
+13, 16
+29, 17
+Starting with Evolutive Algorithm: 
+5356, 18
+18,5356
+
+Size 3000 ; Density 0.4 ; Iteration 29 :
+Creating initial poblation: 
+4, 18
+Starting with Evolutive Algorithm: 
+18,4
+
+Size 3000 ; Density 0.4 ; Iteration 30 :
+Creating initial poblation: 
+3, 15
+6, 16
+51, 17
+Starting with Evolutive Algorithm: 
+17,3
+
+Size 3000 ; Density 0.5 ; Iteration 1 :
+Creating initial poblation: 
+3, 12
+18, 13
+27, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 2 :
+Creating initial poblation: 
+3, 12
+6, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 3 :
+Creating initial poblation: 
+3, 12
+20, 13
+40, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 4 :
+Creating initial poblation: 
+3, 12
+21, 13
+33, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 5 :
+Creating initial poblation: 
+3, 11
+11, 12
+14, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 6 :
+Creating initial poblation: 
+3, 11
+6, 12
+9, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 7 :
+Creating initial poblation: 
+3, 12
+49, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 8 :
+Creating initial poblation: 
+9, 11
+18, 12
+28, 13
+56, 14
+Starting with Evolutive Algorithm: 
+14,9
+
+Size 3000 ; Density 0.5 ; Iteration 9 :
+Creating initial poblation: 
+9, 15
+Starting with Evolutive Algorithm: 
+15,9
+
+Size 3000 ; Density 0.5 ; Iteration 10 :
+Creating initial poblation: 
+3, 12
+30, 13
+Starting with Evolutive Algorithm: 
+298, 14
+14,298
+
+Size 3000 ; Density 0.5 ; Iteration 11 :
+Creating initial poblation: 
+3, 12
+15, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 12 :
+Creating initial poblation: 
+3, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 13 :
+Creating initial poblation: 
+3, 12
+18, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 14 :
+Creating initial poblation: 
+3, 12
+18, 13
+42, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 15 :
+Creating initial poblation: 
+3, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 16 :
+Creating initial poblation: 
+3, 12
+6, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 17 :
+Creating initial poblation: 
+3, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 18 :
+Creating initial poblation: 
+3, 11
+9, 12
+24, 13
+Starting with Evolutive Algorithm: 
+280, 14
+14,280
+
+Size 3000 ; Density 0.5 ; Iteration 19 :
+Creating initial poblation: 
+3, 12
+18, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 20 :
+Creating initial poblation: 
+2, 10
+5, 12
+25, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 3000 ; Density 0.5 ; Iteration 21 :
+Creating initial poblation: 
+3, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 22 :
+Creating initial poblation: 
+3, 12
+11, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 23 :
+Creating initial poblation: 
+3, 11
+8, 12
+14, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 24 :
+Creating initial poblation: 
+3, 12
+15, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 25 :
+Creating initial poblation: 
+3, 13
+Starting with Evolutive Algorithm: 
+13,3
+
+Size 3000 ; Density 0.5 ; Iteration 26 :
+Creating initial poblation: 
+2, 11
+5, 12
+23, 13
+Starting with Evolutive Algorithm: 
+13,2
+
+Size 3000 ; Density 0.5 ; Iteration 27 :
+Creating initial poblation: 
+3, 12
+14, 13
+19, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 28 :
+Creating initial poblation: 
+3, 11
+6, 12
+24, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 29 :
+Creating initial poblation: 
+3, 11
+16, 14
+Starting with Evolutive Algorithm: 
+14,3
+
+Size 3000 ; Density 0.5 ; Iteration 30 :
+Creating initial poblation: 
+2, 11
+7, 12
+13, 13
+Starting with Evolutive Algorithm: 
+4790, 14
+14,4790
+
+Size 3000 ; Density 0.6 ; Iteration 1 :
+Creating initial poblation: 
+2, 9
+8, 11
+22, 12
+Starting with Evolutive Algorithm: 
+12,2
+
+Size 3000 ; Density 0.6 ; Iteration 2 :
+Creating initial poblation: 
+2, 10
+14, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 3 :
+Creating initial poblation: 
+3, 10
+6, 11
+Starting with Evolutive Algorithm: 
+11,3
+
+Size 3000 ; Density 0.6 ; Iteration 4 :
+Creating initial poblation: 
+2, 9
+6, 10
+18, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 5 :
+Creating initial poblation: 
+2, 8
+12, 10
+Starting with Evolutive Algorithm: 
+3597, 11
+11,3597
+
+Size 3000 ; Density 0.6 ; Iteration 6 :
+Creating initial poblation: 
+2, 9
+10, 10
+28, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 7 :
+Creating initial poblation: 
+2, 9
+4, 10
+32, 12
+Starting with Evolutive Algorithm: 
+12,2
+
+Size 3000 ; Density 0.6 ; Iteration 8 :
+Creating initial poblation: 
+2, 9
+6, 10
+Starting with Evolutive Algorithm: 
+7291, 11
+11,7291
+
+Size 3000 ; Density 0.6 ; Iteration 9 :
+Creating initial poblation: 
+2, 9
+4, 10
+Starting with Evolutive Algorithm: 
+10,2
+
+Size 3000 ; Density 0.6 ; Iteration 10 :
+Creating initial poblation: 
+2, 9
+4, 10
+26, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 11 :
+Creating initial poblation: 
+2, 8
+4, 10
+32, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 12 :
+Creating initial poblation: 
+2, 8
+4, 10
+Starting with Evolutive Algorithm: 
+1697, 11
+11,1697
+
+Size 3000 ; Density 0.6 ; Iteration 13 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+10,2
+
+Size 3000 ; Density 0.6 ; Iteration 14 :
+Creating initial poblation: 
+2, 9
+4, 10
+Starting with Evolutive Algorithm: 
+3228, 11
+11,3228
+
+Size 3000 ; Density 0.6 ; Iteration 15 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+3466, 11
+11,3466
+
+Size 3000 ; Density 0.6 ; Iteration 16 :
+Creating initial poblation: 
+2, 9
+10, 10
+Starting with Evolutive Algorithm: 
+10,2
+
+Size 3000 ; Density 0.6 ; Iteration 17 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+885, 11
+11,885
+
+Size 3000 ; Density 0.6 ; Iteration 18 :
+Creating initial poblation: 
+2, 9
+6, 10
+36, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 19 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+8307, 11
+11,8307
+
+Size 3000 ; Density 0.6 ; Iteration 20 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+220, 12
+12,220
+
+Size 3000 ; Density 0.6 ; Iteration 21 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+6331, 11
+11,6331
+
+Size 3000 ; Density 0.6 ; Iteration 22 :
+Creating initial poblation: 
+2, 9
+4, 10
+16, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 23 :
+Creating initial poblation: 
+2, 8
+4, 10
+14, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 24 :
+Creating initial poblation: 
+2, 8
+8, 10
+Starting with Evolutive Algorithm: 
+8465, 11
+11,8465
+
+Size 3000 ; Density 0.6 ; Iteration 25 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+10,2
+
+Size 3000 ; Density 0.6 ; Iteration 26 :
+Creating initial poblation: 
+2, 8
+4, 10
+20, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 27 :
+Creating initial poblation: 
+2, 10
+Starting with Evolutive Algorithm: 
+10,2
+
+Size 3000 ; Density 0.6 ; Iteration 28 :
+Creating initial poblation: 
+2, 10
+20, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 29 :
+Creating initial poblation: 
+2, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.6 ; Iteration 30 :
+Creating initial poblation: 
+2, 8
+4, 9
+18, 11
+Starting with Evolutive Algorithm: 
+11,2
+
+Size 3000 ; Density 0.7 ; Iteration 1 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+9502, 9
+9,9502
+
+Size 3000 ; Density 0.7 ; Iteration 2 :
+Creating initial poblation: 
+2, 7
+4, 8
+Starting with Evolutive Algorithm: 
+8,2
+
+Size 3000 ; Density 0.7 ; Iteration 3 :
+Creating initial poblation: 
+2, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 4 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+8,2
+
+Size 3000 ; Density 0.7 ; Iteration 5 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+8,2
+
+Size 3000 ; Density 0.7 ; Iteration 6 :
+Creating initial poblation: 
+2, 7
+4, 8
+Starting with Evolutive Algorithm: 
+7142, 9
+9,7142
+
+Size 3000 ; Density 0.7 ; Iteration 7 :
+Creating initial poblation: 
+2, 7
+6, 8
+Starting with Evolutive Algorithm: 
+1813, 9
+9,1813
+
+Size 3000 ; Density 0.7 ; Iteration 8 :
+Creating initial poblation: 
+2, 6
+4, 7
+6, 8
+Starting with Evolutive Algorithm: 
+3661, 9
+9,3661
+
+Size 3000 ; Density 0.7 ; Iteration 9 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+6247, 9
+9,6247
+
+Size 3000 ; Density 0.7 ; Iteration 10 :
+Creating initial poblation: 
+2, 7
+4, 8
+Starting with Evolutive Algorithm: 
+4404, 9
+9,4404
+
+Size 3000 ; Density 0.7 ; Iteration 11 :
+Creating initial poblation: 
+2, 7
+4, 8
+Starting with Evolutive Algorithm: 
+8,2
+
+Size 3000 ; Density 0.7 ; Iteration 12 :
+Creating initial poblation: 
+2, 8
+20, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 13 :
+Creating initial poblation: 
+2, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 14 :
+Creating initial poblation: 
+2, 8
+22, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 15 :
+Creating initial poblation: 
+2, 7
+4, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 16 :
+Creating initial poblation: 
+2, 7
+18, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 17 :
+Creating initial poblation: 
+2, 7
+8, 8
+Starting with Evolutive Algorithm: 
+7827, 9
+9,7827
+
+Size 3000 ; Density 0.7 ; Iteration 18 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+10311, 9
+9,10311
+
+Size 3000 ; Density 0.7 ; Iteration 19 :
+Creating initial poblation: 
+2, 7
+6, 8
+Starting with Evolutive Algorithm: 
+4003, 9
+9,4003
+
+Size 3000 ; Density 0.7 ; Iteration 20 :
+Creating initial poblation: 
+2, 8
+12, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 21 :
+Creating initial poblation: 
+2, 8
+8, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 22 :
+Creating initial poblation: 
+2, 6
+4, 8
+Starting with Evolutive Algorithm: 
+8,2
+
+Size 3000 ; Density 0.7 ; Iteration 23 :
+Creating initial poblation: 
+2, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 24 :
+Creating initial poblation: 
+2, 8
+24, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 25 :
+Creating initial poblation: 
+2, 8
+30, 9
+Starting with Evolutive Algorithm: 
+9,2
+
+Size 3000 ; Density 0.7 ; Iteration 26 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+3759, 9
+9,3759
+
+Size 3000 ; Density 0.7 ; Iteration 27 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+8489, 9
+9,8489
+
+Size 3000 ; Density 0.7 ; Iteration 28 :
+Creating initial poblation: 
+2, 7
+6, 8
+Starting with Evolutive Algorithm: 
+1757, 9
+9,1757
+
+Size 3000 ; Density 0.7 ; Iteration 29 :
+Creating initial poblation: 
+2, 7
+6, 8
+Starting with Evolutive Algorithm: 
+2179, 9
+5467, 10
+10,5467
+
+Size 3000 ; Density 0.7 ; Iteration 30 :
+Creating initial poblation: 
+2, 8
+Starting with Evolutive Algorithm: 
+5383, 9
+9,5383
+
+Size 3000 ; Density 0.8 ; Iteration 1 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+3756, 7
+7,3756
+
+Size 3000 ; Density 0.8 ; Iteration 2 :
+Creating initial poblation: 
+1, 5
+4, 6
+6, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 3 :
+Creating initial poblation: 
+1, 6
+21, 7
+Starting with Evolutive Algorithm: 
+5737, 8
+8,5737
+
+Size 3000 ; Density 0.8 ; Iteration 4 :
+Creating initial poblation: 
+1, 5
+3, 6
+14, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 5 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+5218, 7
+7,5218
+
+Size 3000 ; Density 0.8 ; Iteration 6 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+668, 7
+7,668
+
+Size 3000 ; Density 0.8 ; Iteration 7 :
+Creating initial poblation: 
+1, 6
+4, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 8 :
+Creating initial poblation: 
+1, 6
+7, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 9 :
+Creating initial poblation: 
+1, 6
+13, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 10 :
+Creating initial poblation: 
+1, 6
+2, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 11 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+3487, 7
+7,3487
+
+Size 3000 ; Density 0.8 ; Iteration 12 :
+Creating initial poblation: 
+1, 5
+2, 6
+15, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 13 :
+Creating initial poblation: 
+2, 7
+Starting with Evolutive Algorithm: 
+7,2
+
+Size 3000 ; Density 0.8 ; Iteration 14 :
+Creating initial poblation: 
+1, 6
+11, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 15 :
+Creating initial poblation: 
+1, 5
+5, 6
+11, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 16 :
+Creating initial poblation: 
+1, 6
+6, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 17 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 3000 ; Density 0.8 ; Iteration 18 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 3000 ; Density 0.8 ; Iteration 19 :
+Creating initial poblation: 
+1, 5
+2, 6
+12, 7
+Starting with Evolutive Algorithm: 
+1484, 8
+8,1484
+
+Size 3000 ; Density 0.8 ; Iteration 20 :
+Creating initial poblation: 
+2, 7
+Starting with Evolutive Algorithm: 
+7,2
+
+Size 3000 ; Density 0.8 ; Iteration 21 :
+Creating initial poblation: 
+1, 5
+2, 6
+3, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 22 :
+Creating initial poblation: 
+1, 5
+2, 6
+7, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 23 :
+Creating initial poblation: 
+1, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 24 :
+Creating initial poblation: 
+1, 5
+3, 6
+Starting with Evolutive Algorithm: 
+1537, 7
+7,1537
+
+Size 3000 ; Density 0.8 ; Iteration 25 :
+Creating initial poblation: 
+1, 6
+9, 7
+18, 8
+Starting with Evolutive Algorithm: 
+8,1
+
+Size 3000 ; Density 0.8 ; Iteration 26 :
+Creating initial poblation: 
+1, 6
+4, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 27 :
+Creating initial poblation: 
+1, 6
+7, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 28 :
+Creating initial poblation: 
+1, 5
+2, 6
+Starting with Evolutive Algorithm: 
+6,1
+
+Size 3000 ; Density 0.8 ; Iteration 29 :
+Creating initial poblation: 
+1, 6
+12, 7
+Starting with Evolutive Algorithm: 
+7,1
+
+Size 3000 ; Density 0.8 ; Iteration 30 :
+Creating initial poblation: 
+1, 6
+Starting with Evolutive Algorithm: 
+1269, 7
+7,1269
+
+Size 3000 ; Density 0.9 ; Iteration 1 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 2 :
+Creating initial poblation: 
+1, 4
+11, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 3 :
+Creating initial poblation: 
+1, 4
+7, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 4 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 5 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+2095, 6
+6,2095
+
+Size 3000 ; Density 0.9 ; Iteration 6 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 7 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 8 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 9 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 10 :
+Creating initial poblation: 
+1, 4
+6, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 11 :
+Creating initial poblation: 
+1, 4
+10, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 12 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 13 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 14 :
+Creating initial poblation: 
+1, 4
+7, 5
+Starting with Evolutive Algorithm: 
+5483, 6
+6,5483
+
+Size 3000 ; Density 0.9 ; Iteration 15 :
+Creating initial poblation: 
+1, 4
+6, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 16 :
+Creating initial poblation: 
+1, 4
+7, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 17 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 18 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 19 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 20 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 21 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 22 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 23 :
+Creating initial poblation: 
+1, 5
+Starting with Evolutive Algorithm: 
+3833, 6
+6,3833
+
+Size 3000 ; Density 0.9 ; Iteration 24 :
+Creating initial poblation: 
+1, 4
+3, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 25 :
+Creating initial poblation: 
+1, 4
+9, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 26 :
+Creating initial poblation: 
+1, 4
+2, 5
+Starting with Evolutive Algorithm: 
+2732, 6
+6,2732
+
+Size 3000 ; Density 0.9 ; Iteration 27 :
+Creating initial poblation: 
+1, 4
+12, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 28 :
+Creating initial poblation: 
+1, 4
+6, 5
+Starting with Evolutive Algorithm: 
+5,1
+
+Size 3000 ; Density 0.9 ; Iteration 29 :
+Creating initial poblation: 
+1, 4
+5, 5
+Starting with Evolutive Algorithm: 
+4247, 6
+6,4247
+
+Size 3000 ; Density 0.9 ; Iteration 30 :
+Creating initial poblation: 
+1, 4
+4, 5
+Starting with Evolutive Algorithm: 
+5,1
+
