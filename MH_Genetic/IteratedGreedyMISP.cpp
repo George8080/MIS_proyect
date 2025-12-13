@@ -233,10 +233,12 @@ int main(int argc, char const *argv[])
     string file_dir = argv[2];
     size_t pos = file_dir.find("erdos_");
     string name;
-    if (time == '60')
+    if (time == 60)
         name = "./ItGreedy_TimeQuality_Results_60s/Time_Quality_table_";
     else
         name = "./ItGreedy_TimeQuality_Results/Time_Quality_table_";
+    name = name + file_dir.substr(pos + 6);
+    name = name + ".csv";
     ofstream outputFile(name);
 
     outputFile << "Time,Quality" << endl;

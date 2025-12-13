@@ -286,7 +286,7 @@ int main(int argc, char const *argv[])
     string file_dir = argv[2];
     size_t pos = file_dir.find("erdos_");
     string name;
-    if (time == '60')
+    if (time == 60)
         name = "./EA_TimeQuality_Results_60s/Time_Quality_table_";
     else
         name = "./EA_TimeQuality_Results/Time_Quality_table_";
@@ -331,6 +331,7 @@ int main(int argc, char const *argv[])
         if (misp.size() > better_misp.size())
         {
             better_misp = misp;
+            last_time_update = duration_time;
             outputFile << duration_time << "," << better_misp.size() << endl;
             cerr << duration_time << ", " << better_misp.size() << endl;
         }

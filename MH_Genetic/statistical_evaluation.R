@@ -31,8 +31,8 @@ data <- read.csv(data.file, sep=sep)
 #' 
 
 average.function <- mean
-instance.descriptors <- c("nstr", "length", "t")
-to.ignore <- c("inst")
+instance.descriptors <- c("Size", "Density")
+to.ignore <- c("Iteration")
 
 summary.data <- summarizeData(data=data, fun=average.function, 
                               group.by=instance.descriptors, ignore=to.ignore
@@ -44,7 +44,7 @@ summary.data <- summarizeData(data=data, fun=average.function,
 #' For that we can use Friedman's test
 #' 
 
-alg.columns <- c("GREEDY", "RAND_GREEDY", "MH_IT", "MH_EA")
+alg.columns <- c("Greedy", "Rand_Greedy", "MH_ItGreedy", "MH_EvoAlg")
 friedmanTest(data[, alg.columns])
 
 
@@ -78,7 +78,7 @@ all.vs.all <- postHocTest(data=data, algorithms=alg.columns, test="friedman",
 #' Non-grouped plot
 #' 
 
-pdf(file=paste0(plot.dir, "CD_plot_all.pdf"), width=6, height=2.2)
+pdf(file=paste0(plot.dir, "AllMISPs_plot_all.pdf"), width=6, height=2.2)
 plotRanking(all.vs.all$corrected.pval, summary=all.vs.all$summary, alpha=0.05)
 dev.off()
 
