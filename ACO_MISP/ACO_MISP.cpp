@@ -19,6 +19,7 @@ inline bool is_float(char const *argv)
     return false;
 }
 
+/*
 inline float fastPow(float a, float b)
 {
     union
@@ -30,6 +31,7 @@ inline float fastPow(float a, float b)
     u.x[0] = 0;
     return u.d;
 }
+*/
 
 int pheromone_selection(vector<float> &tau, vector<float> &eta, vector<int> &allowed, int alpha, int beta)
 {
@@ -53,7 +55,7 @@ int pheromone_selection(vector<float> &tau, vector<float> &eta, vector<int> &all
     float r = ((float)rand() / (float)RAND_MAX) * den;
     auto it = upper_bound(P.begin(), P.end(), r);
     int pos = (int)(it - P.begin()) - 1;
-    pos = clamp(pos, 0, (int)allowed.size() - 1);
+    pos = min(max(pos, 0), (int)allowed.size() - 1);
     return vertex[pos];
 }
 
@@ -154,6 +156,7 @@ int main(int argc, char const *argv[])
     vector<float> local_heuristic(n);
     for (int i = 0; i < n; i++)
     {
+        // cerr << "Actual Local Heuristic: " << i << endl;
         long long num_1 = 1;
         long long num_2 = 1;
         long long den = 0;
@@ -189,7 +192,7 @@ int main(int argc, char const *argv[])
 
     ////////    Creating tao    ////////
 
-    vector<float> tau(n, 1.0);
+    vector<float> tau(n, 1.0f);
 
     ////////    Preparing for upload data   ////////        COMENTAR EN TUNING - DESCOMENTAR POST_TUNING
     string file_dir = argv[2];
@@ -246,8 +249,8 @@ int main(int argc, char const *argv[])
                 better_misp = all_misps[i];
                 better_misp_size = misp_size[i];
                 last_found = duration_time;
-                outputFile << duration_time << "," << better_misp.size() << endl;
-                cerr << duration_time << ", " << better_misp.size() << endl;
+                outputFile << duration_time << "," << better_misp_size << endl;
+                cerr << duration_time << ", " << better_misp_size << endl;
             }
         }
         if (duration_time > time * 1000)
@@ -259,9 +262,9 @@ int main(int argc, char const *argv[])
         duration_time += chrono::duration_cast<chrono::milliseconds>(end_time - start_time).count();
     }
 
-    cout << better_misp.size() << ',' << last_found << endl;
-    // cout << (better_misp.size() * -1) << endl;
-    cerr << better_misp.size() << ',' << last_found << endl
+    cout << better_misp_size << ',' << last_found << endl;
+    // cout << (better_misp_size * -1) << endl;
+    cerr << "Final Value/Time: " << better_misp_size << ", " << last_found << endl
          << endl;
 
     return 0;
